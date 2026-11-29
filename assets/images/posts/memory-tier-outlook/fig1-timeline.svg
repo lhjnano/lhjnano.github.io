@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3664 2614" width="3664" height="2614">
+<style>text{font-family:'Noto Sans CJK SC', sans-serif;}</style>
+<rect x="0" y="0" width="3664" height="2614" fill="#ffffff"/>
+<!-- header -->
+<text x="1832.0" y="72.0" font-size="42" fill="#161b22" text-anchor="middle">AI 서빙 메모리 계층 전망 타임라인 (2025 Q3 – 2028)</text>
+<text x="1237.3" y="116.0" font-size="24" fill="#37474f">2026-11-29 기준 · 발표·보도·논문 원문 확인분</text>
+<circle cx="1765.5" cy="107.4" r="8.4" fill="#0d47a1"/>
+<text x="1784.7" y="116.0" font-size="24" fill="#37474f">/ 발표된 계획</text>
+<circle cx="1934.5" cy="107.4" r="8.2" fill="#ffffff" stroke="#e8590c" stroke-width="1.9"/><path d="M1934.5,99.2 A8.2,8.2 0 0 0 1934.5,115.5 Z" fill="#e8590c"/>
+<text x="1953.7" y="116.0" font-size="24" fill="#37474f">/ 추정</text>
+<polygon points="2031.8,97.5 2021.5,115.3 2042.1,115.3" fill="#ffffff" stroke="#546e7a" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="2051.0" y="116.0" font-size="24" fill="#37474f">· HBF · CXL · KV 캐시(문맥) 계층</text>
+<!-- legend -->
+<circle cx="917.3" cy="154.8" r="7.0" fill="#0d47a1"/>
+<text x="933.3" y="162.0" font-size="20" fill="#161b22">발표·확인: 기업·단체가 발표했거나 보도로 확인된 사실</text>
+<circle cx="1472.3" cy="154.8" r="6.8" fill="#ffffff" stroke="#e8590c" stroke-width="1.6"/><path d="M1472.3,148.0 A6.8,6.8 0 0 0 1472.3,161.6 Z" fill="#e8590c"/>
+<text x="1488.3" y="162.0" font-size="20" fill="#161b22">계획: 발표된 예정 일정(연기 가능)</text>
+<polygon points="1830.6,146.6 1822.0,161.4 1839.2,161.4" fill="#ffffff" stroke="#546e7a" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="1846.6" y="162.0" font-size="20" fill="#161b22">전망: 조사기관·기업의 추정</text>
+<polygon points="2149.58,145.80 2151.93,152.06 2158.61,152.36 2153.38,156.54 2155.16,162.99 2149.58,159.30 2143.99,162.99 2145.77,156.54 2140.54,152.36 2147.23,152.06" fill="#c92a2a"/>
+<text x="2165.6" y="162.0" font-size="20" fill="#161b22">미확정·리스크</text>
+<rect x="2352.0" y="146" width="30" height="21" rx="4" fill="#bc8cff" fill-opacity="0.16" stroke="#bc8cff" stroke-width="1.5"/>
+<text x="2396.0" y="162.0" font-size="20" fill="#161b22">음영 박스(레인 7): 작성자의 추정(사실 아님)</text>
+<!-- time axis header -->
+<rect x="384" y="222" width="3240" height="40" fill="#e6edf3"/>
+<rect x="2544" y="222" width="1080" height="2244" fill="#e6edf3" fill-opacity="0.45"/>
+<text x="564.0" y="250.0" font-size="22" fill="#161b22" text-anchor="middle">25Q3</text>
+<text x="924.0" y="250.0" font-size="22" fill="#161b22" text-anchor="middle">25Q4</text>
+<text x="1284.0" y="250.0" font-size="22" fill="#161b22" text-anchor="middle">26Q1</text>
+<text x="1644.0" y="250.0" font-size="22" fill="#161b22" text-anchor="middle">26Q2</text>
+<text x="2004.0" y="250.0" font-size="22" fill="#161b22" text-anchor="middle">26Q3</text>
+<text x="2364.0" y="250.0" font-size="22" fill="#161b22" text-anchor="middle">26Q4</text>
+<text x="2724.0" y="250.0" font-size="22" fill="#161b22" text-anchor="middle">27H1</text>
+<text x="3084.0" y="250.0" font-size="22" fill="#161b22" text-anchor="middle">27H2</text>
+<text x="3444.0" y="250.0" font-size="22" fill="#161b22" text-anchor="middle">2028</text>
+<!-- grid -->
+<line x1="384" y1="262" x2="384" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="744" y1="262" x2="744" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="1104" y1="262" x2="1104" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="1464" y1="262" x2="1464" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="1824" y1="262" x2="1824" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="2184" y1="262" x2="2184" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="2544" y1="262" x2="2544" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="2904" y1="262" x2="2904" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="3264" y1="262" x2="3264" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="3624" y1="262" x2="3624" y2="2466" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="40" y1="262" x2="3624" y2="262" stroke="#8b949e" stroke-opacity="0.7" stroke-width="1"/>
+<line x1="40" y1="554" x2="3624" y2="554" stroke="#8b949e" stroke-opacity="0.7" stroke-width="1"/>
+<line x1="40" y1="938" x2="3624" y2="938" stroke="#8b949e" stroke-opacity="0.7" stroke-width="1"/>
+<line x1="40" y1="1260" x2="3624" y2="1260" stroke="#8b949e" stroke-opacity="0.7" stroke-width="1"/>
+<line x1="40" y1="1888" x2="3624" y2="1888" stroke="#8b949e" stroke-opacity="0.7" stroke-width="1"/>
+<line x1="40" y1="2118" x2="3624" y2="2118" stroke="#8b949e" stroke-opacity="0.7" stroke-width="1"/>
+<line x1="40" y1="2318" x2="3624" y2="2318" stroke="#8b949e" stroke-opacity="0.7" stroke-width="1"/>
+<line x1="40" y1="2466" x2="3624" y2="2466" stroke="#8b949e" stroke-opacity="0.7" stroke-width="1"/>
+<!-- now marker -->
+<line x1="2544" y1="222" x2="2544" y2="2466" stroke="#c92a2a" stroke-width="2.5" stroke-dasharray="9,7"/>
+<text x="2556.0" y="208.0" font-size="20" fill="#c92a2a">현재(2026-11-29)</text>
+<!-- lane titles -->
+<text x="40.0" y="292.0" font-size="20" fill="#546e7a">레인 1</text>
+<text x="40.0" y="328.0" font-size="24" fill="#161b22">HBF: 비휘발성(NAND)</text>
+<text x="40.0" y="360.0" font-size="24" fill="#161b22">메모리의 가속기 직결</text>
+<text x="40.0" y="584.0" font-size="20" fill="#546e7a">레인 2</text>
+<text x="40.0" y="620.0" font-size="24" fill="#161b22">CXL 메모리 풀·랙: 하이닉스</text>
+<text x="40.0" y="652.0" font-size="24" fill="#161b22">MARS / 삼성 CMM</text>
+<text x="40.0" y="968.0" font-size="20" fill="#546e7a">레인 3</text>
+<text x="40.0" y="1004.0" font-size="24" fill="#161b22">서빙 스택: 문맥(KV 캐시) 계층을</text>
+<text x="40.0" y="1036.0" font-size="24" fill="#161b22">누가 제어하나</text>
+<text x="40.0" y="1290.0" font-size="20" fill="#546e7a">레인 4</text>
+<text x="40.0" y="1326.0" font-size="24" fill="#161b22">공개 논문 (대기업 연구,</text>
+<text x="40.0" y="1358.0" font-size="24" fill="#161b22">arXiv ID)</text>
+<text x="40.0" y="1918.0" font-size="20" fill="#546e7a">레인 5</text>
+<text x="40.0" y="1954.0" font-size="24" fill="#161b22">시장·공급 지표</text>
+<text x="40.0" y="2148.0" font-size="20" fill="#546e7a">레인 6</text>
+<text x="40.0" y="2184.0" font-size="24" fill="#161b22">하이닉스 인재·협력 제도</text>
+<text x="40.0" y="2348.0" font-size="20" fill="#546e7a">레인 7</text>
+<text x="40.0" y="2384.0" font-size="24" fill="#161b22">[제 분석·추정] 소프트웨어</text>
+<text x="40.0" y="2416.0" font-size="24" fill="#161b22">공백기</text>
+<text x="40.0" y="2446.0" font-size="20" fill="#37474f">(사실 아님 · 작성자의 추정)</text>
+<!-- events -->
+<rect x="392" y="276.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="412.0" cy="301.0" r="7.0" fill="#0d47a1"/>
+<text x="428.0" y="308.0" font-size="20" fill="#161b22">25-08 하이닉스·샌디스크,</text>
+<text x="428.0" y="338.0" font-size="20" fill="#161b22">표준화 협력 착수</text>
+<rect x="1112" y="276.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1132.0" cy="301.0" r="7.0" fill="#0d47a1"/>
+<text x="1148.0" y="308.0" font-size="20" fill="#161b22">26-02 컨소시엄·OCP</text>
+<text x="1148.0" y="338.0" font-size="20" fill="#161b22">워크스트림 출범</text>
+<rect x="1832" y="276.0" width="344" height="50" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="301.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="308.0" font-size="20" fill="#161b22">26-07 규격 초안 0.7</text>
+<rect x="1832" y="338.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="363.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="370.0" font-size="20" fill="#161b22">26년 7~9월 샌디스크, 첫 HBF</text>
+<text x="1868.0" y="400.0" font-size="20" fill="#161b22">다이 테이프아웃</text>
+<rect x="1832" y="430.0" width="344" height="110" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="455.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="462.0" font-size="20" fill="#161b22">26-08-03 첫 표준 규격: 최대</text>
+<text x="1868.0" y="492.0" font-size="20" fill="#161b22">512GB · 0.4~3.0TB/s · UCIe</text>
+<text x="1868.0" y="522.0" font-size="20" fill="#161b22">(Google·Tenstorrent 가입)</text>
+<rect x="2192" y="276.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<polygon points="2212.00,292.00 2214.35,298.26 2221.04,298.56 2215.80,302.74 2217.58,309.19 2212.00,305.50 2206.42,309.19 2208.20,302.74 2202.96,298.56 2209.65,298.26" fill="#c92a2a"/>
+<text x="2228.0" y="308.0" font-size="20" fill="#161b22">GPU 공급사 채택 없음 · NVIDIA</text>
+<text x="2228.0" y="338.0" font-size="20" fill="#161b22">채택 계획 미발표 · 키옥시아 불참</text>
+<rect x="2552" y="276.0" width="344" height="50" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2572.0" cy="301.0" r="6.8" fill="#ffffff" stroke="#e8590c" stroke-width="1.6"/><path d="M2572.0,294.2 A6.8,6.8 0 0 0 2572.0,307.8 Z" fill="#e8590c"/>
+<text x="2588.0" y="308.0" font-size="20" fill="#161b22">27-01 최종 규격 1.0 목표</text>
+<rect x="2912" y="276.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2932.0" cy="301.0" r="6.8" fill="#ffffff" stroke="#e8590c" stroke-width="1.6"/><path d="M2932.0,294.2 A6.8,6.8 0 0 0 2932.0,307.8 Z" fill="#e8590c"/>
+<text x="2948.0" y="308.0" font-size="20" fill="#161b22">27년 샌디스크, 첫 HBF 기반</text>
+<text x="2948.0" y="338.0" font-size="20" fill="#161b22">제품 샘플</text>
+<rect x="3272" y="276.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="3292.0" cy="301.0" r="6.8" fill="#ffffff" stroke="#e8590c" stroke-width="1.6"/><path d="M3292.0,294.2 A6.8,6.8 0 0 0 3292.0,307.8 Z" fill="#e8590c"/>
+<text x="3308.0" y="308.0" font-size="20" fill="#161b22">28년 초 하이닉스 'HBF</text>
+<text x="3308.0" y="338.0" font-size="20" fill="#161b22">Cube' 샘플</text>
+<rect x="3272" y="368.0" width="344" height="50" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<polygon points="3292.0,384.8 3283.4,399.6 3300.6,399.6" fill="#ffffff" stroke="#546e7a" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="3308.0" y="400.0" font-size="20" fill="#161b22">2028년 양산(업계 예상)</text>
+<rect x="392" y="568.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="412.0" cy="593.0" r="7.0" fill="#0d47a1"/>
+<text x="428.0" y="600.0" font-size="20" fill="#161b22">25-09 하이닉스–</text>
+<text x="428.0" y="630.0" font-size="20" fill="#161b22">네이버클라우드 협약</text>
+<rect x="1832" y="568.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="593.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="600.0" font-size="20" fill="#161b22">26-07 메모리 3사, CXL 컨트롤러</text>
+<text x="1868.0" y="630.0" font-size="20" fill="#161b22">자체개발 중단(보도)</text>
+<rect x="1832" y="660.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="685.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="692.0" font-size="20" fill="#161b22">26-07 삼성 CMM-D 3.0 양산 지연</text>
+<text x="1868.0" y="722.0" font-size="20" fill="#161b22">(CXL 3.1 CPU 지연)</text>
+<rect x="2192" y="568.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="593.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="600.0" font-size="20" fill="#161b22">26-10 OCP: MARS 데모 — 랙 안은</text>
+<text x="2228.0" y="630.0" font-size="20" fill="#161b22">CXL, 랙 밖은 RDMA</text>
+<rect x="2192" y="660.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="685.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="692.0" font-size="20" fill="#161b22">26-10 OCP: 삼성 CMM-D 풀링</text>
+<text x="2228.0" y="722.0" font-size="20" fill="#161b22">(AMD 검증) · AI Memory Node</text>
+<rect x="2192" y="752.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="777.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="784.0" font-size="20" fill="#161b22">26-10 OCP: 삼성 CMM-MP 논문</text>
+<text x="2228.0" y="814.0" font-size="20" fill="#161b22">(CXL+이더넷 메모리 풀)</text>
+<rect x="2192" y="844.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="869.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="876.0" font-size="20" fill="#161b22">26-11 SC26: MARS를 HPC</text>
+<text x="2228.0" y="906.0" font-size="20" fill="#161b22">시스템에 전시, 실서비스 검증 계속</text>
+<rect x="2912" y="568.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<polygon points="2932.0,584.8 2923.4,599.6 2940.6,599.6" fill="#ffffff" stroke="#546e7a" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="2948.0" y="600.0" font-size="20" fill="#161b22">27년 중·하반기 신규 메모리 캐퍼</text>
+<text x="2948.0" y="630.0" font-size="20" fill="#161b22">온라인 (Hyperion)</text>
+<rect x="1112" y="952.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1132.0" cy="977.0" r="7.0" fill="#0d47a1"/>
+<text x="1148.0" y="984.0" font-size="20" fill="#161b22">26-03 NVIDIA CMX 발표 —</text>
+<text x="1148.0" y="1014.0" font-size="20" fill="#161b22">이더넷 부착 플래시 G3.5 계층</text>
+<rect x="1472" y="952.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1492.0" cy="977.0" r="7.0" fill="#0d47a1"/>
+<text x="1508.0" y="984.0" font-size="20" fill="#161b22">26년 ISC: DDN 분산 KV 캐시 정식</text>
+<text x="1508.0" y="1014.0" font-size="20" fill="#161b22">출시 (GTC 프리뷰 후)</text>
+<rect x="2192" y="952.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="977.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="984.0" font-size="20" fill="#161b22">26-10 OCP: 삼성 발표 — CXL</text>
+<text x="2228.0" y="1014.0" font-size="20" fill="#161b22">풀링 → SSD 백 KV 오프로드</text>
+<rect x="2192" y="1044.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="1069.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="1076.0" font-size="20" fill="#161b22">26-10 OCP: 하이닉스 '연산 공유</text>
+<text x="2228.0" y="1106.0" font-size="20" fill="#161b22">메모리 풀' 등 발표</text>
+<rect x="2192" y="1136.0" width="344" height="110" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="1161.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="1168.0" font-size="20" fill="#161b22">26-10 OCP 부스: 삼성 AiSIO</text>
+<text x="2228.0" y="1198.0" font-size="20" fill="#161b22">(오픈소스 GPU 직결 저장</text>
+<text x="2228.0" y="1228.0" font-size="20" fill="#161b22">I/O) 시연</text>
+<rect x="1112" y="1274.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1132.0" cy="1299.0" r="7.0" fill="#0d47a1"/>
+<text x="1148.0" y="1306.0" font-size="20" fill="#161b22">26-02 삼성 CMM-H</text>
+<text x="1148.0" y="1336.0" font-size="20" fill="#161b22">(DRAM+NAND) 성능 평가 (IEEE)</text>
+<rect x="1472" y="1274.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1492.0" cy="1299.0" r="7.0" fill="#0d47a1"/>
+<text x="1508.0" y="1306.0" font-size="20" fill="#161b22">26-06 ITME 2606.12556</text>
+<text x="1508.0" y="1336.0" font-size="20" fill="#161b22">(하이닉스)</text>
+<rect x="1832" y="1274.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="1299.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="1306.0" font-size="20" fill="#161b22">26-07 HyMCache 2607.18141</text>
+<text x="1868.0" y="1336.0" font-size="20" fill="#161b22">(하이닉스미국·버지니아텍)</text>
+<rect x="1832" y="1366.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="1391.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="1398.0" font-size="20" fill="#161b22">26-08 PLoRA 2608.05483</text>
+<text x="1868.0" y="1428.0" font-size="20" fill="#161b22">(삼성세미컨덕터 공동)</text>
+<rect x="1832" y="1458.0" width="344" height="110" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="1483.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="1490.0" font-size="20" fill="#161b22">26-08 삼성 'LLM KV Cache</text>
+<text x="1868.0" y="1520.0" font-size="20" fill="#161b22">Storage Using CXL</text>
+<text x="1868.0" y="1550.0" font-size="20" fill="#161b22">Memory' (IEEE)</text>
+<rect x="1832" y="1580.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="1605.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="1612.0" font-size="20" fill="#161b22">26-09 TempoKV 2609.35065</text>
+<text x="1868.0" y="1642.0" font-size="20" fill="#161b22">(삼성세미컨덕터)</text>
+<rect x="1832" y="1672.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="1697.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="1704.0" font-size="20" fill="#161b22">26-09 LM-CXD 2609.26828</text>
+<text x="1868.0" y="1734.0" font-size="20" fill="#161b22">(서강대·삼성전자·ETRI)</text>
+<rect x="1832" y="1764.0" width="344" height="110" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="1789.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="1796.0" font-size="20" fill="#161b22">26-07~10 하이닉스</text>
+<text x="1868.0" y="1826.0" font-size="20" fill="#161b22">Prompt Caching on Flash ·</text>
+<text x="1868.0" y="1856.0" font-size="20" fill="#161b22">SparseTier (IEEE CAL)</text>
+<rect x="2192" y="1274.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="1299.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="1306.0" font-size="20" fill="#161b22">26-10 CMM-MP 2610.22716</text>
+<text x="2228.0" y="1336.0" font-size="20" fill="#161b22">(삼성)</text>
+<rect x="2192" y="1366.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="1391.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="1398.0" font-size="20" fill="#161b22">26-10 VS-Flash 2610.26960</text>
+<text x="2228.0" y="1428.0" font-size="20" fill="#161b22">(삼성세미컨덕터)</text>
+<rect x="2192" y="1458.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="1483.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="1490.0" font-size="20" fill="#161b22">26-10 CANNON — CXL 근접연산</text>
+<text x="2228.0" y="1520.0" font-size="20" fill="#161b22">ANN 검색 (DAC 2026, 하이닉스)</text>
+<rect x="2192" y="1550.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="1575.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="1582.0" font-size="20" fill="#161b22">26-11 ANOR 2611.30417</text>
+<text x="2228.0" y="1612.0" font-size="20" fill="#161b22">(KAIST·하이닉스·Penn State)</text>
+<rect x="752" y="1902.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<polygon points="772.0,1918.8 763.4,1933.6 780.6,1933.6" fill="#ffffff" stroke="#546e7a" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="788.0" y="1934.0" font-size="20" fill="#161b22">2025년 HPC 지출 +17% → 700억</text>
+<text x="788.0" y="1964.0" font-size="20" fill="#161b22">달러 초과 (Hyperion)</text>
+<rect x="1832" y="1902.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="1927.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="1934.0" font-size="20" fill="#161b22">26년 7~9월 샌디스크 SSD 매출</text>
+<text x="1868.0" y="1964.0" font-size="20" fill="#161b22">110억 달러 (전년 동기 +378%)</text>
+<rect x="2192" y="1902.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="1927.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="1934.0" font-size="20" fill="#161b22">26-11-25 AI 투자 우려로 삼성·</text>
+<text x="2228.0" y="1964.0" font-size="20" fill="#161b22">하이닉스 주가 7%대 하락</text>
+<rect x="2192" y="1994.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<polygon points="2212.0,2010.8 2203.4,2025.6 2220.6,2025.6" fill="#ffffff" stroke="#546e7a" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="2228.0" y="2026.0" font-size="20" fill="#161b22">26년 기준 DDR5 가격,</text>
+<text x="2228.0" y="2056.0" font-size="20" fill="#161b22">2021년보다 +300% (Hyperion)</text>
+<rect x="2912" y="1902.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<polygon points="2932.0,1918.8 2923.4,1933.6 2940.6,1933.6" fill="#ffffff" stroke="#546e7a" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="2948.0" y="1934.0" font-size="20" fill="#161b22">27년 데이터센터 낸드 수요 +40%</text>
+<text x="2948.0" y="1964.0" font-size="20" fill="#161b22">(샌디스크, 26년 2배 증가 후)</text>
+<rect x="3272" y="1902.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="3292.0" cy="1927.0" r="6.8" fill="#ffffff" stroke="#e8590c" stroke-width="1.6"/><path d="M3292.0,1920.2 A6.8,6.8 0 0 0 3292.0,1933.8 Z" fill="#e8590c"/>
+<text x="3308.0" y="1934.0" font-size="20" fill="#161b22">28-12 하이닉스 청주 M17</text>
+<text x="3308.0" y="1964.0" font-size="20" fill="#161b22">첫 클린룸</text>
+<rect x="3272" y="1994.0" width="344" height="110" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<polygon points="3292.0,2010.8 3283.4,2025.6 3300.6,2025.6" fill="#ffffff" stroke="#546e7a" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="3308.0" y="2026.0" font-size="20" fill="#161b22">2020년대 말 KV 캐시 ≈ AI</text>
+<text x="3308.0" y="2056.0" font-size="20" fill="#161b22">데이터센터 플래시 수요의 약 1/3</text>
+<text x="3308.0" y="2086.0" font-size="20" fill="#161b22">(샌디스크)</text>
+<rect x="1832" y="2132.0" width="344" height="50" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="1852.0" cy="2157.0" r="7.0" fill="#0d47a1"/>
+<text x="1868.0" y="2164.0" font-size="20" fill="#161b22">26-09-21 AI 해커톤 발표</text>
+<rect x="2192" y="2132.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="2157.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="2164.0" font-size="20" fill="#161b22">26-11-11 본선: 반도체(공정 장비</text>
+<text x="2228.0" y="2194.0" font-size="20" fill="#161b22">원인 추적)·경영(재무제표) 과제</text>
+<rect x="2192" y="2224.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2212.0" cy="2249.0" r="7.0" fill="#0d47a1"/>
+<text x="2228.0" y="2256.0" font-size="20" fill="#161b22">26-11-24 'R&amp;D 도전보상제' 5년</text>
+<text x="2228.0" y="2286.0" font-size="20" fill="#161b22">1000억 원 — 협력사 대상</text>
+<rect x="2552" y="2132.0" width="344" height="80" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+<circle cx="2572.0" cy="2157.0" r="6.8" fill="#ffffff" stroke="#e8590c" stroke-width="1.6"/><path d="M2572.0,2150.2 A6.8,6.8 0 0 0 2572.0,2163.8 Z" fill="#e8590c"/>
+<text x="2588.0" y="2164.0" font-size="20" fill="#161b22">27년 협력사 제안형 '개방형</text>
+<text x="2588.0" y="2194.0" font-size="20" fill="#161b22">혁신' 도입 예정</text>
+<rect x="2192" y="2352.0" width="704" height="80" rx="8" fill="#ffffff"/>
+<rect x="2192" y="2352.0" width="704" height="80" rx="8" fill="#bc8cff" fill-opacity="0.16" stroke="#bc8cff" stroke-width="1.5"/>
+<text x="2208.0" y="2384.0" font-size="20" fill="#161b22">HBF 샘플 전 공백기 — 엔진 중립 '예측·배치·검증' 소프트웨어,</text>
+<text x="2208.0" y="2414.0" font-size="20" fill="#161b22">중립 평가·벤치마크</text>
+<rect x="2912" y="2367.0" width="704" height="50" rx="8" fill="#ffffff"/>
+<rect x="2912" y="2367.0" width="704" height="50" rx="8" fill="#bc8cff" fill-opacity="0.16" stroke="#bc8cff" stroke-width="1.5"/>
+<text x="2928.0" y="2399.0" font-size="20" fill="#161b22">HBF 샘플 평가, 메모리 캐퍼·가격 재편 대응</text>
+<!-- footer -->
+<rect x="2844" y="2496" width="780" height="78" rx="8" fill="#ffffff" stroke="#546e7a" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="2860.0" y="2523.0" font-size="18" fill="#546e7a">2030 참고</text>
+<polygon points="2871.0,2541.6 2862.4,2556.4 2879.6,2556.4" fill="#ffffff" stroke="#546e7a" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="2887.0" y="2557.0" font-size="20" fill="#161b22">CXL 활성화 서버 비중 13% (2030년, Yole 추정)</text>
+<text x="40.0" y="2522.0" font-size="18" fill="#555555">근거: 기업 발표·뉴스룸·논문 원문을 2026-11-29에 직접 확인한 내용.</text>
+<circle cx="585.4" cy="2515.5" r="6.1" fill="#ffffff" stroke="#e8590c" stroke-width="1.4"/><path d="M585.4,2509.4 A6.1,6.1 0 0 0 585.4,2521.6 Z" fill="#e8590c"/>
+<text x="599.8" y="2522.0" font-size="18" fill="#555555">계획은 발표된 일정이며 연기될 수 있음. 세부 출처는 같은 폴더의 evidence 문서 참조.</text>
+<text x="40.0" y="2552.0" font-size="18" fill="#555555">레인 7은 사실이 아니라 분석자의 추정이며, 레인 4의 논문은 arXiv 제출일 기준.</text>
+</svg>

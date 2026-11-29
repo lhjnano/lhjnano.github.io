@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2440 1116" width="2440" height="1116" font-family="'Noto Sans CJK SC','Noto Sans KR','Malgun Gothic',sans-serif" role="img"><rect x="0" y="0" width="2440" height="1116" fill="#ffffff"/>
+<defs><marker id="mk-n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd8"/></marker><marker id="mk-t" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f7b6c"/></marker><marker id="mk-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b35900"/></marker><marker id="mk-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/></marker><marker id="mk-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker><marker id="mk-p" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f42c1"/></marker></defs>
+<text x="34.0" y="46.0" font-size="27" fill="#0b1f3a" font-weight="700" text-anchor="start">회사별 고민·도전 지도 — 어느 층에 서서 어디로 움직이나</text>
+<text x="34.0" y="78.0" font-size="17" fill="#59636e" font-weight="400" text-anchor="start">칩 = 확인된 발표·논문 · 점선 화살표 = 제가 보는 주력 이동 방향(추정) · 맨 오른쪽 열은 아직 주인 없는 자리(제 분석)</text>
+<text x="269.0" y="128.0" font-size="20" fill="#1f4fd8" font-weight="700" text-anchor="start">SK하이닉스</text>
+<text x="269.0" y="152.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">메모리사 · 매체·장치·소프트웨어</text>
+<text x="700.0" y="128.0" font-size="20" fill="#0f7b6c" font-weight="700" text-anchor="start">삼성전자</text>
+<text x="700.0" y="152.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">메모리사 · 장치 종류가 많음</text>
+<text x="1131.0" y="128.0" font-size="20" fill="#b35900" font-weight="700" text-anchor="start">NVIDIA</text>
+<text x="1131.0" y="152.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">가속기 · 서빙 소프트웨어</text>
+<text x="1562.0" y="128.0" font-size="20" fill="#8a6d00" font-weight="700" text-anchor="start">샌디스크 · 키옥시아</text>
+<text x="1562.0" y="152.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">NAND 제조</text>
+<text x="1993.0" y="128.0" font-size="20" fill="#6f42c1" font-weight="700" text-anchor="start">열린 자리 (제 분석)</text>
+<text x="1993.0" y="152.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">엔진 중립 부품 — 사실 아님</text>
+<rect x="34.0" y="184.0" width="2376.0" height="116.0" rx="0" fill="#fbfcfd" stroke="none" />
+<text x="34.0" y="238.0" font-size="17.5" fill="#0b1f3a" font-weight="700" text-anchor="start">데이터 파이프라인 · 영구 저장</text>
+<text x="34.0" y="260.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">가중치 · 데이터셋 · 체크포인트</text>
+<line x1="34.0" y1="184.0" x2="2410.0" y2="184.0" stroke="#d1d9e0" stroke-width="1.3" />
+<g transform="translate(269.0,204.0)"><rect x="0.0" y="0.0" width="223.4" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="111.7" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">eSSD (PS1010 · PEB210)</text><rect x="0.0" y="38.0" width="268.6" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="134.3" y="59.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">Prompt Caching on Flash (논문)</text></g>
+<g transform="translate(700.0,204.0)"><rect x="0.0" y="0.0" width="220.2" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="110.1" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">PM1763 · BM1773 (출하)</text><rect x="0.0" y="38.0" width="144.6" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="72.3" y="59.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">AiSIO (오픈소스)</text></g>
+<g transform="translate(1131.0,204.0)"></g>
+<g transform="translate(1562.0,204.0)"></g>
+<g transform="translate(1993.0,204.0)"><rect x="0.0" y="0.0" width="266.9" height="30.0" rx="15" fill="#f3eefc" stroke="#a78bda" /><text x="133.4" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">병렬 FS · 데이터 파이프라인 결합</text></g>
+<text x="34.0" y="354.0" font-size="17.5" fill="#0b1f3a" font-weight="700" text-anchor="start">서빙 스택</text>
+<text x="34.0" y="376.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">예측 · 배치 · 준비 타이밍 ·</text>
+<text x="34.0" y="394.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">검증</text>
+<line x1="34.0" y1="300.0" x2="2410.0" y2="300.0" stroke="#d1d9e0" stroke-width="1.3" />
+<g transform="translate(269.0,320.0)"><rect x="0.0" y="0.0" width="218.0" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="109.0" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">HyMCache · ITME (논문)</text><rect x="0.0" y="38.0" width="207.1" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="103.6" y="59.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">연산 공유 메모리 풀 (발표)</text></g>
+<g transform="translate(700.0,320.0)"><rect x="0.0" y="0.0" width="231.8" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="115.9" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">TempoKV · LM-CXD (논문)</text><rect x="0.0" y="38.0" width="277.6" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="138.8" y="59.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">CXL 풀링 → SSD 백 오프로드 (발표)</text></g>
+<g transform="translate(1131.0,320.0)"><rect x="0.0" y="0.0" width="292.9" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="146.4" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">Dynamo · DOCA Memos · Grove</text></g>
+<g transform="translate(1562.0,320.0)"></g>
+<g transform="translate(1993.0,320.0)"><rect x="0.0" y="0.0" width="141.1" height="30.0" rx="15" fill="#f3eefc" stroke="#a78bda" /><text x="70.5" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">엔진 중립 어댑터</text><rect x="149.1" y="0.0" width="177.5" height="30.0" rx="15" fill="#f3eefc" stroke="#a78bda" /><text x="237.9" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">중립 평가 · 벤치마크</text></g>
+<rect x="34.0" y="416.0" width="2376.0" height="116.0" rx="0" fill="#fbfcfd" stroke="none" />
+<text x="34.0" y="470.0" font-size="17.5" fill="#0b1f3a" font-weight="700" text-anchor="start">장치</text>
+<text x="34.0" y="492.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">컨트롤러 · 장치 내 캐시 · 근접</text>
+<text x="34.0" y="510.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">연산</text>
+<line x1="34.0" y1="416.0" x2="2410.0" y2="416.0" stroke="#d1d9e0" stroke-width="1.3" />
+<g transform="translate(269.0,436.0)"><rect x="0.0" y="0.0" width="156.5" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="78.2" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">CMM-DDR5 2세대</text><rect x="164.5" y="0.0" width="173.9" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="251.4" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">CMM-Ax (CXL-PNM)</text></g>
+<g transform="translate(700.0,436.0)"><rect x="0.0" y="0.0" width="260.8" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="130.4" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">CMM-D·H·B·MP 평가 (논문)</text><rect x="0.0" y="38.0" width="214.3" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="107.1" y="59.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">VS-Flash · PLoRA (논문)</text></g>
+<g transform="translate(1131.0,436.0)"><rect x="0.0" y="0.0" width="300.2" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="150.1" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">BlueField-4 CMX (이더넷 부착 플래시)</text></g>
+<g transform="translate(1562.0,436.0)"></g>
+<g transform="translate(1993.0,436.0)"></g>
+<text x="34.0" y="586.0" font-size="17.5" fill="#0b1f3a" font-weight="700" text-anchor="start">패브릭</text>
+<text x="34.0" y="608.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">CXL 스위치 · 이더넷 RDMA ·</text>
+<text x="34.0" y="626.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">UCIe</text>
+<line x1="34.0" y1="532.0" x2="2410.0" y2="532.0" stroke="#d1d9e0" stroke-width="1.3" />
+<g transform="translate(269.0,552.0)"><rect x="0.0" y="0.0" width="291.2" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="145.6" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">MARS 시연: 랙 안 CXL · 랙 간 RDMA</text></g>
+<g transform="translate(700.0,552.0)"><rect x="0.0" y="0.0" width="201.9" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="101.0" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">CMM-MP (CXL + 이더넷)</text><rect x="0.0" y="38.0" width="239.4" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="119.7" y="59.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">CMM-D DCD 풀링 (AMD 검증)</text></g>
+<g transform="translate(1131.0,552.0)"><rect x="0.0" y="0.0" width="167.2" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="83.6" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">Spectrum-X RDMA</text><rect x="175.2" y="0.0" width="162.0" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="256.2" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">Vera CPU: CXL 3.1</text></g>
+<g transform="translate(1562.0,552.0)"><rect x="0.0" y="0.0" width="179.9" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="90.0" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">HBF 규격 (UCIe 채택)</text></g>
+<g transform="translate(1993.0,552.0)"></g>
+<rect x="34.0" y="648.0" width="2376.0" height="154.0" rx="0" fill="#fbfcfd" stroke="none" />
+<text x="34.0" y="721.0" font-size="17.5" fill="#0b1f3a" font-weight="700" text-anchor="start">매체</text>
+<text x="34.0" y="743.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">HBM · DRAM · NAND(HBF)</text>
+<line x1="34.0" y1="648.0" x2="2410.0" y2="648.0" stroke="#d1d9e0" stroke-width="1.3" />
+<g transform="translate(269.0,668.0)"><rect x="0.0" y="0.0" width="127.1" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="63.6" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">HBF 표준 주도</text><rect x="135.1" y="0.0" width="201.3" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="235.8" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">H3 · SparseTier (논문)</text></g>
+<g transform="translate(700.0,668.0)"><rect x="0.0" y="0.0" width="223.0" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="111.5" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">3D 메모리 아키텍처 (zHBM)</text><rect x="0.0" y="38.0" width="174.0" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="87.0" y="59.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">HBF 컨소시엄 불가입</text></g>
+<g transform="translate(1131.0,668.0)"></g>
+<g transform="translate(1562.0,668.0)"><rect x="0.0" y="0.0" width="193.5" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="96.7" y="21.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">첫 HBF 다이 테이프아웃</text><rect x="0.0" y="38.0" width="156.0" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="78.0" y="59.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">HBF 적층 특허 2건</text><rect x="0.0" y="76.0" width="224.1" height="30.0" rx="15" fill="#eef3ff" stroke="#b6c6f5" /><text x="112.1" y="97.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="middle">키옥시아: 저지연 SSD (대안)</text></g>
+<g transform="translate(1993.0,668.0)"></g>
+<line x1="34.0" y1="802.0" x2="2410.0" y2="802.0" stroke="#d1d9e0" stroke-width="1.3" />
+<line x1="255.0" y1="110.0" x2="255.0" y2="1050.0" stroke="#e3e8ee" stroke-width="1" />
+<line x1="686.0" y1="110.0" x2="686.0" y2="1050.0" stroke="#e3e8ee" stroke-width="1" />
+<line x1="1117.0" y1="110.0" x2="1117.0" y2="1050.0" stroke="#e3e8ee" stroke-width="1" />
+<line x1="1548.0" y1="110.0" x2="1548.0" y2="1050.0" stroke="#e3e8ee" stroke-width="1" />
+<line x1="1979.0" y1="110.0" x2="1979.0" y2="1050.0" stroke="#e3e8ee" stroke-width="1" />
+<line x1="662.0" y1="725.0" x2="662.0" y2="358.0" stroke="#1f4fd8" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#mk-n)"/>
+<line x1="1093.0" y1="474.0" x2="1093.0" y2="358.0" stroke="#0f7b6c" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#mk-t)" marker-start="url(#mk-t)"/>
+<line x1="1524.0" y1="358.0" x2="1524.0" y2="590.0" stroke="#b35900" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#mk-a)"/>
+<line x1="1955.0" y1="725.0" x2="1955.0" y2="590.0" stroke="#8a6d00" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#mk-s)"/>
+<rect x="263.0" y="816.0" width="415.0" height="100.0" rx="10" fill="#fffbe6" stroke="#e6cf7a" />
+<text x="277.0" y="843.0" font-size="15" fill="#8a6d00" font-weight="700" text-anchor="start">걸고 있는 질문</text>
+<text x="277.0" y="869.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">매체를 다 갖고 있을 때, 무엇을 어느 매체에 둘지 누가</text>
+<text x="277.0" y="894.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">정하나</text>
+<rect x="263.0" y="928.0" width="415.0" height="122.0" rx="10" fill="#f3eefc" stroke="#a78bda" />
+<text x="277.0" y="955.0" font-size="15" fill="#6f42c1" font-weight="700" text-anchor="start">다음에 걸 것으로 보이는 실험 (추정)</text>
+<text x="277.0" y="981.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· 배치기·희소 어텐션을 제품 SW로</text>
+<text x="277.0" y="1005.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· GPU 벤더 채택 확보 (UCIe)</text>
+<text x="277.0" y="1029.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· 자기 prefetch API를 서빙 엔진에</text>
+<rect x="694.0" y="816.0" width="415.0" height="100.0" rx="10" fill="#fffbe6" stroke="#e6cf7a" />
+<text x="708.0" y="843.0" font-size="15" fill="#8a6d00" font-weight="700" text-anchor="start">걸고 있는 질문</text>
+<text x="708.0" y="869.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">카드가 많을 때, 무엇을 제품으로 남기고 참조</text>
+<text x="708.0" y="894.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">소프트웨어는 누가 쥐나</text>
+<rect x="694.0" y="928.0" width="415.0" height="122.0" rx="10" fill="#f3eefc" stroke="#a78bda" />
+<text x="708.0" y="955.0" font-size="15" fill="#6f42c1" font-weight="700" text-anchor="start">다음에 걸 것으로 보이는 실험 (추정)</text>
+<text x="708.0" y="981.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· CMM 종류 수렴</text>
+<text x="708.0" y="1005.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· 오픈소스·공동논문으로 참조 구현</text>
+<text x="708.0" y="1029.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· AI용 낸드 자체 경로 정렬</text>
+<rect x="1125.0" y="816.0" width="415.0" height="100.0" rx="10" fill="#fffbe6" stroke="#e6cf7a" />
+<text x="1139.0" y="843.0" font-size="15" fill="#8a6d00" font-weight="700" text-anchor="start">걸고 있는 질문</text>
+<text x="1139.0" y="869.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">문맥 계층의 컨트롤 포인트를 소프트웨어로 쥘 수 있나</text>
+<rect x="1125.0" y="928.0" width="415.0" height="122.0" rx="10" fill="#f3eefc" stroke="#a78bda" />
+<text x="1139.0" y="955.0" font-size="15" fill="#6f42c1" font-weight="700" text-anchor="start">다음에 걸 것으로 보이는 실험 (추정)</text>
+<text x="1139.0" y="981.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· KV 인터페이스를 자기 생태계에</text>
+<text x="1139.0" y="1005.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· 매체는 남의 몫, 컨트롤은 SW로</text>
+<rect x="1556.0" y="816.0" width="415.0" height="100.0" rx="10" fill="#fffbe6" stroke="#e6cf7a" />
+<text x="1570.0" y="843.0" font-size="15" fill="#8a6d00" font-weight="700" text-anchor="start">걸고 있는 질문</text>
+<text x="1570.0" y="869.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">HBF 웨이퍼를 누가 찍나. 적층형과 저지연 SSD형 중 누가</text>
+<text x="1570.0" y="894.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">이기나</text>
+<rect x="1556.0" y="928.0" width="415.0" height="122.0" rx="10" fill="#f3eefc" stroke="#a78bda" />
+<text x="1570.0" y="955.0" font-size="15" fill="#6f42c1" font-weight="700" text-anchor="start">다음에 걸 것으로 보이는 실험 (추정)</text>
+<text x="1570.0" y="981.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· HBF 생산처 확보</text>
+<text x="1570.0" y="1005.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· 키옥시아·삼성·마이크론 대안 경로 분화</text>
+<rect x="1987.0" y="816.0" width="415.0" height="100.0" rx="10" fill="#fffbe6" stroke="#e6cf7a" />
+<text x="2001.0" y="843.0" font-size="15" fill="#8a6d00" font-weight="700" text-anchor="start">걸고 있는 질문</text>
+<text x="2001.0" y="869.0" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">회사별 API가 갈릴 때, 그 사이를 잇는 부품이 사업이 되나</text>
+<rect x="1987.0" y="928.0" width="415.0" height="122.0" rx="10" fill="#f3eefc" stroke="#a78bda" />
+<text x="2001.0" y="955.0" font-size="15" fill="#6f42c1" font-weight="700" text-anchor="start">다음에 걸 것으로 보이는 실험 (추정)</text>
+<text x="2001.0" y="981.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· 준비 타이밍·배치 어댑터</text>
+<text x="2001.0" y="1005.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· 중립 평가 하네스</text>
+<text x="2001.0" y="1029.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="start">· HPC 워크로드 특화</text>
+<text x="34.0" y="1086.0" font-size="15.5" fill="#59636e" font-weight="400" text-anchor="start">층 순서는 틈 지도(3절)와 같습니다. 화살표와 오른쪽 열은 사실이 아니라 분석자의 추정이고, 칩의 근거는 2·4·5절과 근거 장부에 있습니다.</text>
+</svg>

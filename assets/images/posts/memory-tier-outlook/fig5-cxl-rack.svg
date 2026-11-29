@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" width="1100" height="430" font-family="'Noto Sans CJK SC','Noto Sans KR','Malgun Gothic',sans-serif" role="img"><rect x="0" y="0" width="1100" height="430" fill="#ffffff"/>
+<defs><marker id="fm-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd8"/></marker></defs>
+<rect x="24.0" y="56.0" width="520.0" height="280.0" rx="10" fill="#fbfcfd" stroke="#8b949e" stroke-dasharray="8 6"/>
+<text x="44.0" y="86.0" font-size="18" fill="#0b1f3a" font-weight="700" text-anchor="start">랙 A — GPU·CPU 서버 랙</text>
+<rect x="48.0" y="106.0" width="150.0" height="62.0" rx="8" fill="#fff" stroke="#c4cdd6" />
+<text x="123.0" y="144.0" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">prefill 서버</text>
+<line x1="123.0" y1="168.0" x2="123.0" y2="236.0" stroke="#8b949e" stroke-width="2" />
+<rect x="218.0" y="106.0" width="150.0" height="62.0" rx="8" fill="#fff" stroke="#c4cdd6" />
+<text x="293.0" y="144.0" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">decode 서버</text>
+<line x1="293.0" y1="168.0" x2="293.0" y2="236.0" stroke="#8b949e" stroke-width="2" />
+<rect x="388.0" y="106.0" width="136.0" height="62.0" rx="8" fill="#fff" stroke="#c4cdd6" />
+<text x="456.0" y="144.0" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">CPU 서버</text>
+<line x1="456.0" y1="168.0" x2="456.0" y2="236.0" stroke="#8b949e" stroke-width="2" />
+<text x="134.0" y="208.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">CXL</text>
+<rect x="48.0" y="236.0" width="476.0" height="68.0" rx="8" fill="#dbe7ff" stroke="#b6c6f5" />
+<text x="286.0" y="265.0" font-size="17" fill="#0b1f3a" font-weight="700" text-anchor="middle">CXL 메모리 풀</text>
+<text x="286.0" y="289.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">복사 없이 공유 (load/store)</text>
+<text x="44.0" y="322.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">prefill 서버가 쓴 KV를 decode 서버가 그대로 읽는다.</text>
+<rect x="616.0" y="56.0" width="460.0" height="280.0" rx="10" fill="#fbfcfd" stroke="#8b949e" stroke-dasharray="8 6"/>
+<text x="636.0" y="86.0" font-size="18" fill="#0b1f3a" font-weight="700" text-anchor="start">메모리 랙 — GPU 없음</text>
+<rect x="640.0" y="106.0" width="412.0" height="80.0" rx="8" fill="#dbe7ff" stroke="#b6c6f5" />
+<text x="846.0" y="138.0" font-size="17" fill="#0b1f3a" font-weight="700" text-anchor="middle">DRAM 전용 CXL 풀</text>
+<text x="846.0" y="163.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">GPU가 RDMA로 읽어 지연이 낮고 일정</text>
+<rect x="640.0" y="204.0" width="412.0" height="104.0" rx="8" fill="#fff3e0" stroke="#e8a66b" />
+<text x="846.0" y="238.0" font-size="17" fill="#0b1f3a" font-weight="700" text-anchor="middle">DRAM + NAND 하이브리드 풀</text>
+<text x="846.0" y="264.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">장치 안의 작은 DRAM이 캐시 역할</text>
+<text x="846.0" y="286.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">전체 KV는 NAND에 — 용량은 크고 느림</text>
+<line x1="550.0" y1="196.0" x2="608.0" y2="196.0" stroke="#1f4fd8" stroke-width="4" marker-end="url(#fm-a)"/>
+<text x="579.0" y="184.0" font-size="15.5" fill="#1f4fd8" font-weight="700" text-anchor="middle">RDMA</text>
+<text x="579.0" y="218.0" font-size="13.5" fill="#59636e" font-weight="400" text-anchor="middle">이더넷</text>
+<text x="24.0" y="376.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">랙 안은 CXL, 랙 밖은 RDMA. 시연 단계(pathfinding)이고 제품이 아니다.  출처: SK hynix America 게시글</text>
+<text x="24.0" y="400.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">서빙 스택이 API로 &#x27;미리 올릴 KV&#x27;를 장치에 알린다.  출처: HyMCache (arXiv 2607.18141)</text>
+</svg>

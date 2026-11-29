@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300" font-family="'Noto Sans CJK SC','Noto Sans KR','Malgun Gothic',sans-serif" role="img"><rect x="0" y="0" width="1100" height="300" fill="#ffffff"/>
+<text x="150.0" y="48.0" font-size="18" fill="#0b1f3a" font-weight="700" text-anchor="start">HBM — DRAM 적층 (휘발성)</text>
+<rect x="150.0" y="64.0" width="240.0" height="30.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="150.0" y="98.0" width="240.0" height="30.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="150.0" y="132.0" width="240.0" height="30.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="150.0" y="166.0" width="240.0" height="30.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="150.0" y="202.0" width="240.0" height="36.0" rx="4" fill="#d1d9e0" stroke="#8b949e" />
+<text x="270.0" y="226.0" font-size="15" fill="#1f2328" font-weight="400" text-anchor="middle">로직 다이</text>
+<line x1="200.0" y1="64.0" x2="200.0" y2="238.0" stroke="#8b949e" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="270.0" y1="64.0" x2="270.0" y2="238.0" stroke="#8b949e" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="340.0" y1="64.0" x2="340.0" y2="238.0" stroke="#8b949e" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="270.0" y="150.0" font-size="14" fill="#59636e" font-weight="400" text-anchor="middle">TSV</text>
+<text x="650.0" y="48.0" font-size="18" fill="#0b1f3a" font-weight="700" text-anchor="start">HBF — NAND 적층 (비휘발성)</text>
+<rect x="650.0" y="64.0" width="240.0" height="30.0" rx="4" fill="#fff3e0" stroke="#e8a66b" />
+<rect x="650.0" y="98.0" width="240.0" height="30.0" rx="4" fill="#fff3e0" stroke="#e8a66b" />
+<rect x="650.0" y="132.0" width="240.0" height="30.0" rx="4" fill="#fff3e0" stroke="#e8a66b" />
+<rect x="650.0" y="166.0" width="240.0" height="30.0" rx="4" fill="#fff3e0" stroke="#e8a66b" />
+<rect x="650.0" y="202.0" width="240.0" height="36.0" rx="4" fill="#d1d9e0" stroke="#8b949e" />
+<text x="770.0" y="226.0" font-size="15" fill="#1f2328" font-weight="400" text-anchor="middle">로직 다이</text>
+<line x1="700.0" y1="64.0" x2="700.0" y2="238.0" stroke="#8b949e" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="770.0" y1="64.0" x2="770.0" y2="238.0" stroke="#8b949e" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="840.0" y1="64.0" x2="840.0" y2="238.0" stroke="#8b949e" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="770.0" y="150.0" font-size="14" fill="#59636e" font-weight="400" text-anchor="middle">TSV</text>
+<rect x="60.0" y="246.0" width="980.0" height="40.0" rx="8" fill="#f6f8fa" stroke="#c4cdd6" />
+<text x="550.0" y="273.0" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">가속기 (GPU · CPU)</text>
+<text x="905.0" y="236.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">UCIe</text>
+</svg>

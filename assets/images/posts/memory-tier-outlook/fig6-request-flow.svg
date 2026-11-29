@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" width="1100" height="330" font-family="'Noto Sans CJK SC','Noto Sans KR','Malgun Gothic',sans-serif" role="img"><rect x="0" y="0" width="1100" height="330" fill="#ffffff"/>
+<defs><marker id="fs-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker></defs>
+<rect x="40.0" y="36.0" width="214.0" height="48.0" rx="8" fill="#eef3ff" stroke="#b6c6f5" />
+<text x="147.0" y="66.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="middle">요청 접수</text>
+<line x1="258.0" y1="60.0" x2="296.0" y2="60.0" stroke="#8b949e" stroke-width="2" marker-end="url(#fs-g)"/>
+<rect x="302.0" y="36.0" width="214.0" height="48.0" rx="8" fill="#eef3ff" stroke="#b6c6f5" />
+<text x="409.0" y="66.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="middle">KV 있나 확인</text>
+<line x1="520.0" y1="60.0" x2="558.0" y2="60.0" stroke="#8b949e" stroke-width="2" marker-end="url(#fs-g)"/>
+<rect x="564.0" y="36.0" width="214.0" height="48.0" rx="8" fill="#eef3ff" stroke="#b6c6f5" />
+<text x="671.0" y="66.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="middle">prefill (없으면 계산)</text>
+<line x1="782.0" y1="60.0" x2="820.0" y2="60.0" stroke="#8b949e" stroke-width="2" marker-end="url(#fs-g)"/>
+<rect x="826.0" y="36.0" width="214.0" height="48.0" rx="8" fill="#eef3ff" stroke="#b6c6f5" />
+<text x="933.0" y="66.0" font-size="16.5" fill="#1f2328" font-weight="400" text-anchor="middle">decode (토큰 생성)</text>
+<text x="40.0" y="142.0" font-size="16.5" fill="#c62828" font-weight="700" text-anchor="start">(1) 준비가 늦음</text>
+<rect x="300.0" y="124.0" width="60.0" height="36.0" rx="4" fill="#f6f8fa" stroke="#c4cdd6" />
+<rect x="360.0" y="124.0" width="380.0" height="36.0" rx="4" fill="#ffd8d8" stroke="#e39a9a" />
+<text x="550.0" y="148.0" font-size="15.5" fill="#7a1f1f" font-weight="400" text-anchor="middle">KV를 아래 계층에서 불러오는 동안 GPU가 기다림</text>
+<rect x="740.0" y="124.0" width="360.0" height="36.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<text x="920.0" y="148.0" font-size="15.5" fill="#0b1f3a" font-weight="400" text-anchor="middle">decode</text>
+<text x="40.0" y="232.0" font-size="16.5" fill="#0f7b6c" font-weight="700" text-anchor="start">(2) 미리 올려둠</text>
+<rect x="112.0" y="196.0" width="188.0" height="16.0" rx="4" fill="#d9f0ec" stroke="#0f7b6c" />
+<text x="116.0" y="191.0" font-size="13.5" fill="#0f7b6c" font-weight="400" text-anchor="start">접수 전에 프리페치로 올려둠</text>
+<rect x="300.0" y="214.0" width="60.0" height="36.0" rx="4" fill="#f6f8fa" stroke="#c4cdd6" />
+<rect x="360.0" y="214.0" width="740.0" height="36.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<text x="730.0" y="238.0" font-size="15.5" fill="#0b1f3a" font-weight="400" text-anchor="middle">바로 decode — 첫 토큰이 빨라짐 (TTFT 단축)</text>
+<text x="40.0" y="292.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">TempoKV: &#x27;논리적 KV 적중 ≠ 꺼낼 준비 완료&#x27; — 언제 올릴지가 문제 (arXiv 2609.35065)</text>
+<text x="40.0" y="316.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">HyMCache · ITME: 서빙 스택이 prefetch API로 장치 안의 DRAM 캐시를 미리 채움 (arXiv 2607.18141 · 2606.12556)</text>
+</svg>

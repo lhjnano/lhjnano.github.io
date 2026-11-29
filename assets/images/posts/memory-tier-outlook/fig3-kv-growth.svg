@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" width="1100" height="430" font-family="'Noto Sans CJK SC','Noto Sans KR','Malgun Gothic',sans-serif" role="img"><rect x="0" y="0" width="1100" height="430" fill="#ffffff"/>
+<defs><marker id="fk-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker><marker id="fk-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd8"/></marker></defs>
+<text x="40.0" y="24.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">프롬프트 (입력 토큰)</text>
+<rect x="40.0" y="34.0" width="52.0" height="34.0" rx="8" fill="#fff" stroke="#c4cdd6" />
+<text x="66.0" y="57.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">t1</text>
+<rect x="100.0" y="34.0" width="52.0" height="34.0" rx="8" fill="#fff" stroke="#c4cdd6" />
+<text x="126.0" y="57.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">t2</text>
+<rect x="160.0" y="34.0" width="52.0" height="34.0" rx="8" fill="#fff" stroke="#c4cdd6" />
+<text x="186.0" y="57.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">t3</text>
+<rect x="220.0" y="34.0" width="52.0" height="34.0" rx="8" fill="#fff" stroke="#c4cdd6" />
+<text x="246.0" y="57.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">t4</text>
+<rect x="280.0" y="34.0" width="52.0" height="34.0" rx="8" fill="#fff" stroke="#c4cdd6" />
+<text x="306.0" y="57.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">t5</text>
+<rect x="340.0" y="34.0" width="52.0" height="34.0" rx="8" fill="#fff" stroke="#c4cdd6" />
+<text x="366.0" y="57.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="middle">t6</text>
+<line x1="196.0" y1="74.0" x2="196.0" y2="98.0" stroke="#1f4fd8" stroke-width="2.5" marker-end="url(#fk-a)"/>
+<text x="210.0" y="93.0" font-size="15.5" fill="#1f2328" font-weight="400" text-anchor="start">prefill: 한 번에 계산해 K·V를 저장</text>
+<rect x="40.0" y="104.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="100.0" y="104.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="160.0" y="104.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="220.0" y="104.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="280.0" y="104.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="340.0" y="104.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<text x="40.0" y="160.0" font-size="15.5" fill="#1f2328" font-weight="400" text-anchor="start">KV 캐시 6칸 — 길이에 비례해 자란다</text>
+<rect x="40.0" y="182.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="100.0" y="182.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="160.0" y="182.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="220.0" y="182.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="280.0" y="182.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="340.0" y="182.0" width="52.0" height="34.0" rx="4" fill="#dbe7ff" stroke="#b6c6f5" />
+<rect x="400.0" y="182.0" width="52.0" height="34.0" rx="4" fill="#ffe3c2" stroke="#e8a66b" />
+<rect x="460.0" y="182.0" width="52.0" height="34.0" rx="4" fill="#ffe3c2" stroke="#e8a66b" />
+<rect x="520.0" y="182.0" width="52.0" height="34.0" rx="4" fill="#ffe3c2" stroke="#e8a66b" />
+<text x="40.0" y="238.0" font-size="15.5" fill="#1f2328" font-weight="400" text-anchor="start">토큰을 하나 만들 때마다 K·V가 한 칸씩 추가 (decode)</text>
+<text x="40.0" y="266.0" font-size="15" fill="#59636e" font-weight="400" text-anchor="start">대화가 길어지고 에이전트가 단계를 거칠수록 커진다.</text>
+<rect x="700.0" y="40.0" width="380.0" height="44.0" rx="8" fill="#eef3ff" stroke="#b6c6f5" />
+<text x="714.0" y="68.0" font-size="16" fill="#1f2328" font-weight="400" text-anchor="start">GPU 안 HBM  (NVIDIA 분류 G1)</text>
+<line x1="670.0" y1="88.0" x2="670.0" y2="112.0" stroke="#8b949e" stroke-width="2" marker-end="url(#fk-g)"/>
+<line x1="1110.0" y1="112.0" x2="1110.0" y2="88.0" stroke="#1f4fd8" stroke-width="2" marker-end="url(#fk-a)"/>
+<rect x="700.0" y="112.0" width="380.0" height="44.0" rx="8" fill="#eef3ff" stroke="#b6c6f5" />
+<text x="714.0" y="140.0" font-size="16" fill="#1f2328" font-weight="400" text-anchor="start">서버 DRAM  (G2)</text>
+<line x1="670.0" y1="160.0" x2="670.0" y2="184.0" stroke="#8b949e" stroke-width="2" marker-end="url(#fk-g)"/>
+<line x1="1110.0" y1="184.0" x2="1110.0" y2="160.0" stroke="#1f4fd8" stroke-width="2" marker-end="url(#fk-a)"/>
+<rect x="700.0" y="184.0" width="380.0" height="44.0" rx="8" fill="#f3eefc" stroke="#a78bda" />
+<text x="714.0" y="212.0" font-size="16" fill="#1f2328" font-weight="400" text-anchor="start">CXL 메모리 풀 — 메모리사 제안</text>
+<line x1="670.0" y1="232.0" x2="670.0" y2="256.0" stroke="#8b949e" stroke-width="2" marker-end="url(#fk-g)"/>
+<line x1="1110.0" y1="256.0" x2="1110.0" y2="232.0" stroke="#1f4fd8" stroke-width="2" marker-end="url(#fk-a)"/>
+<rect x="700.0" y="256.0" width="380.0" height="44.0" rx="8" fill="#fff3e0" stroke="#e8a66b" />
+<text x="714.0" y="284.0" font-size="16" fill="#1f2328" font-weight="400" text-anchor="start">SSD · CMX  (G3 · G3.5)</text>
+<line x1="670.0" y1="304.0" x2="670.0" y2="328.0" stroke="#8b949e" stroke-width="2" marker-end="url(#fk-g)"/>
+<line x1="1110.0" y1="328.0" x2="1110.0" y2="304.0" stroke="#1f4fd8" stroke-width="2" marker-end="url(#fk-a)"/>
+<rect x="700.0" y="328.0" width="380.0" height="44.0" rx="8" fill="#f6f8fa" stroke="#c4cdd6" />
+<text x="714.0" y="356.0" font-size="16" fill="#1f2328" font-weight="400" text-anchor="start">공유 저장  (G4)</text>
+<text x="560.0" y="20.0" font-size="14" fill="#59636e" font-weight="400" text-anchor="end">넘치면 내려둠 (오프로드)</text>
+<text x="1114.0" y="20.0" font-size="14" fill="#59636e" font-weight="400" text-anchor="end">필요할 때 미리 올림 (프리페치)</text>
+<text x="700.0" y="410.0" font-size="14.5" fill="#59636e" font-weight="400" text-anchor="start">G1~G4 분류는 NVIDIA CMX 블로그. CXL 메모리 풀은 그 분류 밖의 계층이다.</text>
+</svg>
