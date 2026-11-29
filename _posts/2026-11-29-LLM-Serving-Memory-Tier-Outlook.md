@@ -37,11 +37,11 @@ NVIDIA는 이 사다리에 이름을 붙였다. G1은 GPU 안의 HBM, G2는 서�
 
 전체 흐름부터 보자. 2026년 4분기까지는 원문으로 확인된 발표와 보도이고 그 오른쪽은 회사가 밝힌 일정과 기관의 추정이다. 점선 너머는 아직 오지 않은 구간이다.
 
-<figure style="overflow-x:auto;margin:1em 0">
-<object type="image/svg+xml" data="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" width="1832" height="1520" style="max-width:none;pointer-events:auto">
+<figure>
+<object id="fig-timeline-obj" type="image/svg+xml" data="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" style="width:100%;height:auto;aspect-ratio:2150/1784">
 <img src="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" alt="AI 서빙 메모리 계층 전망 타임라인 2025년 3분기부터 2028년까지. HBF 표준화와 규격과 샘플 일정, CXL 메모리 풀의 MARS와 CMM 동향, NVIDIA CMX와 DDN 분산 KV 캐시와 서빙 스택 논문들, DDR5 가격과 낸드 수요 같은 시장 지표, 그리고 마지막 레인의 소프트웨어 공백기 추정이 발표·확인·계획·전망·미확정 표시와 함께 배열된다" />
 </object>
-<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 2. 서빙 메모리 계층 전망 타임라인 · <a href="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 2. 서빙 메모리 계층 전망 타임라인으로 상자를 클릭하면 원문 출처가 열리고 휠과 버튼으로 확대할 수 있다</figcaption>
 </figure>
 
 타임라인을 관통하는 패가 넷 있다. HBF가 NAND를 가속기 곁으로 끌어올리려는 첫 패, CXL로 메모리를 랙 단위로 묶으려는 둘째 패, NVIDIA가 문맥 저장의 컨트롤 포인트를 소프트웨어로 쥐려는 셋째 패, 그리고 시장이 이 모든 것을 밀어붙이는 넷째 패다. 순서대로 보자.
@@ -118,8 +118,10 @@ LM-CXD의 측정은 특히 가치 있다. 공동 연구진이 일반 CXL-SSD를 
 네 편의 논문이 같은 문제를 다루면서 저마다 다른 인터페이스를 만들었다는 사실 자체가 다음 이야기다. HyMCache의 API와 ITME의 프리페치 인터페이스와 TempoKV와 LM-CXD는 서로 호환되지 않는다. NVIDIA는 자기 스택에 맞추고 메모리 회사들은 각자 SDK를 낸다. 누가 이기든 표준이 아니라는 뜻이다.
 
 <figure>
+<object id="fig-company-map-obj" type="image/svg+xml" data="/assets/images/posts/memory-tier-outlook/fig2-company-map.svg" style="width:100%;height:auto;aspect-ratio:2440/1116">
 <img src="/assets/images/posts/memory-tier-outlook/fig2-company-map.svg" alt="SK하이닉스와 삼성전자와 NVIDIA와 샌디스크·키옥시아가 매체와 장치와 패브릭과 서빙 스택의 어느 층에 서 있는지 보여주는 회사별 지도로 확인된 발표와 논문은 칩으로, 주력 이동 방향은 점선 화살표로, 오른쪽 열은 아직 주인 없는 자리로 표시된다" />
-<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 6. 어느 회사가 어느 층에 서서 어디로 움직이는지의 지도 · <a href="/assets/images/posts/memory-tier-outlook/fig2-company-map.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
+</object>
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 6. 어느 회사가 어느 층에 서서 어디로 움직이는지의 지도</figcaption>
 </figure>
 
 업계가 아직 답을 못 준 질문을 정리하면 셋이다. 첫째 인터페이스다. 서빙 엔진과 장치 사이의 약속이 네 편의 논문에서 네 갈래로 갈라져 있고 통일된 표준이 없다. 둘째 측정이다. 기업 발표 수치는 전부 자가 측정이고 서버 구성과 스위치 토폴로지와 지연이 미공개다. LM-CXD 같은 삼성 동맹의 내부 비판적 측정과 StorageReview의 현장 지적이 드문 예외다. 셋째 보증이다. 서버와 장치와 패브릭과 운영체제와 프레임워크의 조합이 함께 동작한다는 확인 체계가 없다. 검증된 조합 목록 같은 것이 아직 없다.
@@ -226,3 +228,6 @@ SK하이닉스는 장치의 준비 동작에 가깝다. 호스트의 추측 읽�
 [hyperion]: https://www.hpcuserforum.com/wp-content/uploads/2026/10/Mark_Nossokoff_New_Directions_in_Storage_and_Interconnects_Hyperion_Research_Oct_2026_HPC_UF_8f5e9ab027.pdf
 [bf]: https://blocksandfiles.com/flash/2026/10/30/sandisks-flash-revenue-rocket-accelerates-some-more/5306734
 [trendforce]: https://www.trendforce.com/news/2026/08/04/sk-hynix-sandisk-debut-hbf-standard-to-challenge-ai-memory-bottlenecks-with-google-tenstorrent-support/
+
+<script src="/assets/vendor/svg-pan-zoom/svg-pan-zoom.min.js"></script>
+<script src="/assets/js/figure-zoom.js"></script>
