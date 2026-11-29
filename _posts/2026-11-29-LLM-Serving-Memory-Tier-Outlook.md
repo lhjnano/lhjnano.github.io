@@ -84,21 +84,21 @@ HBF는 NAND 플래시를 HBM처럼 가속기에 직결하자는 구상이다. �
 
 | 논문 | 게재 | 소속 | 한 줄 요지 |
 |---|---|---|---|
-| CMM-H PMEM | IEEE CAL 25(1) | 삼성 | DRAM+NAND 결합 CMM-H 평가. 최대 1억 랜덤 읽기 IOPS |
-| H3 | IEEE CAL | SK하이닉스 | 읽기 전용 데이터를 HBF에. HBF는 지연·쓰기 수명·전력이 약점 |
-| CMM-Ax | IEEE TC | SK하이닉스 | FPGA 기반 CXL Type-3. 4.54배 처리량, 쿼리당 에너지 5.56배 절감 |
-| ITME | arXiv 2606.12556 | SK hynix | CXL 하이브리드를 TB급 바이트 주소 원격 메모리로 |
-| Prompt Caching on Flash | IEEE CAL | SK하이닉스 | SSD 병렬성으로 TTFT 42%↓, 내부 병렬성으로 추가 45%↓ |
-| HyMCache | arXiv 2607.18141 | SK hynix America + Virginia Tech | LMCache 대비 3.0배. Mooncake보다 30% 낮지만 DRAM 16배 절약 |
-| PLoRA | arXiv 2608.05483 | UCSD 등 + 삼성 | 풀드 메모리의 근접 연산으로 멀티-LoRA 서빙 |
-| LLM KV Cache Storage Using CXL Memory | IEEE CAL 25(2) | 삼성 | CMM 4종을 vLLM+LMCache로 비교 |
-| LM-CXD | arXiv 2609.26828 | 서강대·삼성·ETRI | 일반 CXL-SSD는 DRAM보다 약 3배 느리고 NVMe보다 빠르지 않음 |
-| TempoKV | arXiv 2609.35065 | 삼성 | 논리적 KV 적중은 꺼낼 준비 완료가 아니다. 준비 타이밍 계층 |
-| CMM-MP | arXiv 2610.22716 | 삼성 | CXL과 이더넷을 결합한 목적형 풀링 장치 |
-| VS-Flash | arXiv 2610.26960 | 삼성 | 플래시 위 벡터 검색, 연산 위치를 런타임에 선택 |
-| SparseTier | IEEE CAL | SK하이닉스 | HBF 대역폭은 용량에 비례하지 않는다. 희소 어텐션과 배치 |
-| CANNON | DAC 2026 | SK하이닉스 | 실제 CXL 하드웨어에서 완전 오프로드된 ANN 검색 |
-| ANOR | arXiv 2611.30417 | KAIST·SK hynix·Penn State | GPU-PNM 계층의 희소 어텐션 |
+| [CMM-H PMEM](https://ieeexplore.ieee.org/ielx8/10208/11321093/11415655.pdf?arnumber=11415655) | IEEE CAL 25(1) | 삼성 | DRAM+NAND 결합 CMM-H 평가. 최대 1억 랜덤 읽기 IOPS |
+| [H3](https://research.skhynix.com/publications/detail/seq/116) | IEEE CAL | SK하이닉스 | 읽기 전용 데이터를 HBF에. HBF는 지연·쓰기 수명·전력이 약점 |
+| [CMM-Ax](https://research.skhynix.com/blog/insights/detail/toward-deployable-cxl-pnm-the-cmm-ax-prototype-and-software-stack) | IEEE TC | SK하이닉스 | FPGA 기반 CXL Type-3. 4.54배 처리량, 쿼리당 에너지 5.56배 절감 |
+| [ITME](https://arxiv.org/abs/2606.12556) | arXiv 2606.12556 | SK hynix | CXL 하이브리드를 TB급 바이트 주소 원격 메모리로 |
+| [Prompt Caching on Flash](https://research.skhynix.com/publications/detail/seq/118) | IEEE CAL | SK하이닉스 | SSD 병렬성으로 TTFT 42%↓, 내부 병렬성으로 추가 45%↓ |
+| [HyMCache](https://arxiv.org/abs/2607.18141) | arXiv 2607.18141 | SK hynix America + Virginia Tech | LMCache 대비 3.0배. Mooncake보다 30% 낮지만 DRAM 16배 절약 |
+| [PLoRA](https://arxiv.org/abs/2608.05483) | arXiv 2608.05483 | UCSD 등 + 삼성 | 풀드 메모리의 근접 연산으로 멀티-LoRA 서빙 |
+| [LLM KV Cache Storage Using CXL Memory](https://www.computer.org/csdl/api/v1/periodical/trans/ca/2026/02/11642129/2iSPsYOsLx6/download-article/pdf) | IEEE CAL 25(2) | 삼성 | CMM 4종을 vLLM+LMCache로 비교 |
+| [LM-CXD](https://arxiv.org/abs/2609.26828) | arXiv 2609.26828 | 서강대·삼성·ETRI | 일반 CXL-SSD는 DRAM보다 약 3배 느리고 NVMe보다 빠르지 않음 |
+| [TempoKV](https://arxiv.org/abs/2609.35065) | arXiv 2609.35065 | 삼성 | 논리적 KV 적중은 꺼낼 준비 완료가 아니다. 준비 타이밍 계층 |
+| [CMM-MP](https://arxiv.org/abs/2610.22716) | arXiv 2610.22716 | 삼성 | CXL과 이더넷을 결합한 목적형 풀링 장치 |
+| [VS-Flash](https://arxiv.org/abs/2610.26960) | arXiv 2610.26960 | 삼성 | 플래시 위 벡터 검색, 연산 위치를 런타임에 선택 |
+| [SparseTier](https://research.skhynix.com/publications/next-gen-memory-storage-solution) | IEEE CAL | SK하이닉스 | HBF 대역폭은 용량에 비례하지 않는다. 희소 어텐션과 배치 |
+| [CANNON](https://research.skhynix.com/publications/detail/seq/119) | DAC 2026 | SK하이닉스 | 실제 CXL 하드웨어에서 완전 오프로드된 ANN 검색 |
+| [ANOR](https://arxiv.org/abs/2611.30417) | arXiv 2611.30417 | KAIST·SK hynix·Penn State | GPU-PNM 계층의 희소 어텐션 |
 
 <figure>
 <img src="/assets/images/posts/memory-tier-outlook/fig6-request-flow.svg" alt="요청 접수부터 KV 캐시 확인과 prefill과 decode를 거치는 흐름에서 준비가 늦으면 KV를 아래 계층에서 기다리는 동안 응답이 밀리는 모습과 준비 타이밍이 빠르면 흐름이 끊기지 않는 모습" />
@@ -126,7 +126,22 @@ LM-CXD의 측정은 특히 가치 있다. 공동 연구진이 일반 CXL-SSD를 
 
 ## 특허가 말해주는 방향
 
-논문이 현재라면 특허는 방향감이다. 공개 서류를 열어 확인한 것 중에서 주제별로 골라 보면 세 방향이 뚜렷하다.
+논문이 현재라면 특허는 방향감이다. 원문을 열어 확인한 열 건을 표로 남긴다.
+
+| 공개번호 | 출원인 | 방향 | 요지 |
+|---|---|---|---|
+| [US20260228532A1](https://patents.google.com/patent/US20260228532A1/en) | 삼성전자 | KV 캐시 | Q와 K 텐서로 토큰 중요도를 정하는 KV 캐시 압축 |
+| [WO2026063712A1](https://patents.google.com/patent/WO2026063712A1/en) | 삼성전자 | KV 캐시 | 사용자 질의 처리의 프롬프트·KV 캐시 재사용 |
+| [WO2026015313A2](https://patents.google.com/patent/WO2026015313A2/en) | 삼성전자 | 근접 연산 | 적층 메모리와 처리 요소를 한 패키지에 둔 NMC |
+| [US20260010797A1](https://patents.google.com/patent/US20260010797A1/en) | 삼성 SDS | KV 캐시 | 신경망으로 출력 길이를 예측해 캐시를 배정 |
+| [CN121455858A](https://patents.google.com/patent/CN121455858A/en) | SK hynix | 근접 연산 | 추측 읽기 요청과 남은 시간에 맞춘 읽기 버퍼 |
+| [US20260020255A1](https://patents.google.com/patent/US20260020255A1/en) | SK hynix | 근접 연산 | 앞뒤 메모리 패키지와 모듈 컨트롤러를 갖춘 모듈 |
+| [US20260056658A1](https://patents.google.com/patent/US20260056658A1/en) | SK hynix | 근접 연산 | 단위 압축과 병렬 압축 해제 |
+| [US20260003499A1](https://patents.google.com/patent/US20260003499A1/en) | SK hynix | 근접 연산 | 압축 저장 영역과 빈 영역의 큐 관리 |
+| [US20260006802A1](https://patents.google.com/patent/US20260006802A1/en) | SanDisk | HBF 적층 | NAND와 컨트롤러 본딩 조립체의 TSV 수직 적층 |
+| [US20260130282A1](https://patents.google.com/patent/US20260130282A1/en) | SanDisk | HBF 적층 | TSV를 가드 링으로 보호한 적층 구조 |
+
+서지 정보만 확인한 후보가 일곱 건 더 있지만 청구항을 열지 못했으므로 이 표에는 원문을 확인한 열 건만 담았다. 표에서 세 방향이 뚜렷이 읽힌다.
 
 삼성전자는 KV 캐시의 저장과 관리에 집중한다. Q와 K 텐서로 토큰 중요도를 정해 K와 V를 클러스터로 묶는 압축 방법, 신경망으로 출력 토큰 길이를 예측해 캐시를 배정하는 학습형 관리자가 대표적이다. 계열사인 삼성 SDS 명의의 관리자 특허까지 포함하면 캐시 계층을 지능화하는 방향이 분명하다.
 
