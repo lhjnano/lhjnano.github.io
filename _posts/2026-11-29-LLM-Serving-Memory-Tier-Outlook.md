@@ -41,7 +41,7 @@ NVIDIA는 이 사다리에 이름을 붙였다. G1은 GPU 안의 HBM, G2는 서�
 <object type="image/svg+xml" data="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" width="1832" height="1520" style="max-width:none;pointer-events:auto">
 <img src="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" alt="AI 서빙 메모리 계층 전망 타임라인 2025년 3분기부터 2028년까지. HBF 표준화와 규격과 샘플 일정, CXL 메모리 풀의 MARS와 CMM 동향, NVIDIA CMX와 DDN 분산 KV 캐시와 서빙 스택 논문들, DDR5 가격과 낸드 수요 같은 시장 지표, 그리고 마지막 레인의 소프트웨어 공백기 추정이 발표·확인·계획·전망·미확정 표시와 함께 배열된다" />
 </object>
-<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 2. 서빙 메모리 계층 전망 타임라인으로 상자를 클릭하면 원문 출처가 새 탭에서 열리고 좌우로 스크롤해서 크게 볼 수 있으며 원본 크기는 <a href="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" target="_blank" rel="noopener">SVG 파일</a>로 연다. 26Q4까지는 원문 확인, 오른쪽은 계획과 전망이며 마지막 레인은 작성자 추정이다</figcaption>
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 2. 서빙 메모리 계층 전망 타임라인 · <a href="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 타임라인을 관통하는 패가 넷 있다. HBF가 NAND를 가속기 곁으로 끌어올리려는 첫 패, CXL로 메모리를 랙 단위로 묶으려는 둘째 패, NVIDIA가 문맥 저장의 컨트롤 포인트를 소프트웨어로 쥐려는 셋째 패, 그리고 시장이 이 모든 것을 밀어붙이는 넷째 패다. 순서대로 보자.
@@ -119,7 +119,7 @@ LM-CXD의 측정은 특히 가치 있다. 공동 연구진이 일반 CXL-SSD를 
 
 <figure>
 <img src="/assets/images/posts/memory-tier-outlook/fig2-company-map.svg" alt="SK하이닉스와 삼성전자와 NVIDIA와 샌디스크·키옥시아가 매체와 장치와 패브릭과 서빙 스택의 어느 층에 서 있는지 보여주는 회사별 지도로 확인된 발표와 논문은 칩으로, 주력 이동 방향은 점선 화살표로, 오른쪽 열은 아직 주인 없는 자리로 표시된다" />
-<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 6. 어느 회사가 어느 층에 서서 어디로 움직이는지의 지도로 오른쪽 열이 아직 주인 없는 자리다</figcaption>
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 6. 어느 회사가 어느 층에 서서 어디로 움직이는지의 지도 · <a href="/assets/images/posts/memory-tier-outlook/fig2-company-map.svg" target="_blank" rel="noopener">크게 보기</a></figcaption>
 </figure>
 
 업계가 아직 답을 못 준 질문을 정리하면 셋이다. 첫째 인터페이스다. 서빙 엔진과 장치 사이의 약속이 네 편의 논문에서 네 갈래로 갈라져 있고 통일된 표준이 없다. 둘째 측정이다. 기업 발표 수치는 전부 자가 측정이고 서버 구성과 스위치 토폴로지와 지연이 미공개다. LM-CXD 같은 삼성 동맹의 내부 비판적 측정과 StorageReview의 현장 지적이 드문 예외다. 셋째 보증이다. 서버와 장치와 패브릭과 운영체제와 프레임워크의 조합이 함께 동작한다는 확인 체계가 없다. 검증된 조합 목록 같은 것이 아직 없다.
