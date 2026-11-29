@@ -38,7 +38,7 @@ NVIDIA는 이 사다리에 이름을 붙였다. G1은 GPU 안의 HBM, G2는 서�
 전체 흐름부터 보자. 2026년 4분기까지는 원문으로 확인된 발표와 보도이고 그 오른쪽은 회사가 밝힌 일정과 기관의 추정이다. 점선 너머는 아직 오지 않은 구간이다.
 
 <figure style="overflow-x:auto;margin:1em 0">
-<object type="image/svg+xml" data="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" width="1832" height="1307" style="max-width:none;pointer-events:auto">
+<object type="image/svg+xml" data="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" width="1832" height="1520" style="max-width:none;pointer-events:auto">
 <img src="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" alt="AI 서빙 메모리 계층 전망 타임라인 2025년 3분기부터 2028년까지. HBF 표준화와 규격과 샘플 일정, CXL 메모리 풀의 MARS와 CMM 동향, NVIDIA CMX와 DDN 분산 KV 캐시와 서빙 스택 논문들, DDR5 가격과 낸드 수요 같은 시장 지표, 그리고 마지막 레인의 소프트웨어 공백기 추정이 발표·확인·계획·전망·미확정 표시와 함께 배열된다" />
 </object>
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 2. 서빙 메모리 계층 전망 타임라인으로 상자를 클릭하면 원문 출처가 새 탭에서 열리고 좌우로 스크롤해서 크게 볼 수 있으며 원본 크기는 <a href="/assets/images/posts/memory-tier-outlook/fig1-timeline.svg" target="_blank" rel="noopener">SVG 파일</a>로 연다. 26Q4까지는 원문 확인, 오른쪽은 계획과 전망이며 마지막 레인은 작성자 추정이다</figcaption>
@@ -143,7 +143,19 @@ LM-CXD의 측정은 특히 가치 있다. 공동 연구진이 일반 CXL-SSD를 
 | [US20260006802A1](https://patents.google.com/patent/US20260006802A1/en) | SanDisk | HBF 적층 | NAND와 컨트롤러 본딩 조립체의 TSV 수직 적층 |
 | [US20260130282A1](https://patents.google.com/patent/US20260130282A1/en) | SanDisk | HBF 적층 | TSV를 가드 링으로 보호한 적층 구조 |
 
-서지 정보만 확인한 후보가 일곱 건 더 있지만 청구항을 열지 못했으므로 이 표에는 원문을 확인한 열 건만 담았다. 표에서 세 방향이 뚜렷이 읽힌다.
+청구항을 열지 못한 서지 후보 일곱 건은 아래 표에 링크만 남긴다. 출원인과 날짜는 Patsnap 페이지 기준이고 내용은 검색 색인의 발췌가 근거다.
+
+| 공개번호 | 출원인 | 제목 | 신청·우선일 | 공개일 |
+|---|---|---|---|---|
+| [KR20250016370A](https://patents.google.com/patent/KR20250016370A/en) | 삼성전자 | CXL device and computing system | 신청 2025-01-14 | 2025-02-03 |
+| [CN120930785A](https://patents.google.com/patent/CN120930785A/en) | 삼성전자 중국 반도체 | Key value storage method and host device | 신청 2025-07-24 | 2025-11-11 |
+| [CN121562801A](https://patents.google.com/patent/CN121562801A/en) | 삼성전자 중국 반도체 | Inference system and inference method | 신청 2025-11-17 | 2026-02-24 |
+| [CN121997983A](https://patents.google.com/patent/CN121997983A/en) | 삼성전자 중국 반도체 | Neural network model acceleration, PNM and GPU device | 신청 2025-12-24 | 2026-05-08 |
+| [CN122261790A](https://patents.google.com/patent/CN122261790A/en) | 삼성전자 중국 반도체 | Method executed by memory expansion device | 신청 2026-02-05 | 2026-06-23 |
+| [US12717727B2](https://patents.google.com/patent/US12717727B2/en) | SK hynix | Cluster system for sharing data using pooled memory | 우선 2024-06-20 | 2026-08-25 (등록) |
+| [US20260086719A1](https://patents.google.com/patent/US20260086719A1/en) | SK hynix | Apparatus for improving compatibility of computer-memory link-based device | 우선 2024-09-25 | 2026-03-26 |
+
+두 표를 겹쳐 보면 세 방향이 뚜렷이 읽힌다.
 
 삼성전자는 KV 캐시의 저장과 관리에 집중한다. Q와 K 텐서로 토큰 중요도를 정해 K와 V를 클러스터로 묶는 압축 방법, 신경망으로 출력 토큰 길이를 예측해 캐시를 배정하는 학습형 관리자가 대표적이다. 계열사인 삼성 SDS 명의의 관리자 특허까지 포함하면 캐시 계층을 지능화하는 방향이 분명하다.
 
