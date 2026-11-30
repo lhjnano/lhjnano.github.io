@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 286" width="760" role="img">
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="760" height="286" fill="#ffffff"/>
+<text x="380" y="32" font-size="14" fill="#2c3e50" text-anchor="middle" font-weight="700">오류의 세 축은 대응이 갈린다</text>
+<rect x="25" y="80" width="340" height="120" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="195" y="128" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="700">NAND 특성 오류</text>
+<text x="195" y="143" font-size="10" fill="#495057" text-anchor="middle">UECC·CECC·프로그램 실패</text>
+<text x="195" y="158" font-size="10" fill="#495057" text-anchor="middle">사본으로 우회하거나 리프레시</text>
+<rect x="395" y="80" width="340" height="120" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="565" y="128" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="700">명령 형식 오류</text>
+<text x="565" y="143" font-size="10" fill="#495057" text-anchor="middle">무효 주소·무효 필드</text>
+<text x="565" y="158" font-size="10" fill="#495057" text-anchor="middle">소프트웨어 버그를 고쳐야 한다</text>
+<rect x="25" y="226" width="710" height="38" rx="8" fill="#f0f4f8" stroke="#666666" stroke-width="1.5"/>
+<text x="380" y="249" font-size="11" fill="#495057" text-anchor="middle">셋째 축은 베이스 다이의 일시 상태로 기다리거나 회피한다</text>
+</svg>

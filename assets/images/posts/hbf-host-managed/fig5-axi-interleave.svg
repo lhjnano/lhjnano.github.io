@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 286" width="760" role="img">
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="760" height="286" fill="#ffffff"/>
+<text x="380" y="32" font-size="14" fill="#2c3e50" text-anchor="middle" font-weight="700">가상 AXI 포트의 주소 인터리빙</text>
+<rect x="25" y="80" width="340" height="120" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="195" y="128" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="700">4KiB 인터리빙</text>
+<text x="195" y="143" font-size="10" fill="#495057" text-anchor="middle">네 포트가 고르게 주소를 나눠 가짐</text>
+<text x="195" y="158" font-size="10" fill="#495057" text-anchor="middle">최대 읽기 대역폭이 나온다</text>
+<rect x="395" y="80" width="340" height="120" rx="10" fill="#f0f4f8" stroke="#666666" stroke-width="2"/>
+<text x="565" y="128" font-size="12" fill="#666666" text-anchor="middle" font-weight="700">관리의 트레이드오프</text>
+<text x="565" y="143" font-size="10" fill="#495057" text-anchor="middle">포트를 늘리면 병렬성이 커지지만</text>
+<text x="565" y="158" font-size="10" fill="#495057" text-anchor="middle">소프트웨어 주소 관리가 복잡해진다</text>
+<rect x="25" y="226" width="710" height="38" rx="8" fill="#f0f4f8" stroke="#666666" stroke-width="1.5"/>
+<text x="380" y="249" font-size="11" fill="#495057" text-anchor="middle">파일시스템의 블록 크기 선택과 같은 트레이드오프다</text>
+</svg>
