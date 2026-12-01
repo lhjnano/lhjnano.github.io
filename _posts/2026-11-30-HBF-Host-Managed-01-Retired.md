@@ -51,9 +51,19 @@ SSD 컨트롤러가 하던 일을 하나씩 대조해 보면 HBF의 설계 태�
 
 AW는 쓰기 주소 채널이고 AR은 읽기 주소 채널이다. 관리 명령이 하나의 주소 버스에서 opcode로 갈린다는 구조는 NVMe의 admin queue와 같은 발상이다. 채널은 다르지만 패턴은 하나다. 관리를 데이터 경로와 분리된 명령 경로로 옮기고 그 경로의 어휘를 스토리지에서 빌려온 것이다.
 
-장치의 물리 구조도 파일시스템 관점에서 이해할 수 있는데 HBF는 세 개의 개체로 이뤄진다. 베이스 다이는 호스트 트래픽과 UCIe 프로토콜을 처리하고 코어 다이와 통신한다. 코어 다이는 16개 NAND 다이를 담는다. TSV 채널이 베이스 다이에서 코어 다이로 신호를 올린다. SSD에서 컨트롤러와 낸드가 별도 칩이었던 것과 달리 HBF는 하나의 패키지 안에 다이로 적층된다. 컨트롤러의 역할이 축소된 채로 베이스 다이 안에 흡수된 구조다.
+장치의 물리 구조도 파일시스템 관점에서 이해할 수 있는데 HBF는 세 개의 개체로 이뤄진다. 베이스 다이는 호스트 트래픽과 UCIe 프로토콜을 처리하고 코어 다이와 통신한다. 코어 다이는 16개 NAND 다이를 담는다.
 
-성능 숫자도 짚어둔다. 호스트 채널 하나의 대역폭은 256GB/s이고 채널이 16개라 링크 총 원시 대역폭은 4096GB/s다. 프로토콜 효율 75%를 적용하면 유효 대역폭은 3072GB/s다. 스피드 그레이드는 셋인데 최대 사용자 대역폭이 각각 0.384, 1.536, 3.072TB/s다. 그레이드 3의 3.072TB/s는 유효 대역폭과 같다. 512GiB HBF 네 개를 한 호스트에 붙이면 2TiB가 되는데 이 그림이 규격이 드는 예(그림 2, p.18)다.
+<figure>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig01-base-die.png" alt="베이스 다이 내부의 채널별 블록과 16개 채널이 공유하는 공통 블록을 보여주는 상위 수준 구성도" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 1. 베이스 다이의 상위 수준 구조. 채널별 블록과 공통 블록이 나뉜다</figcaption>
+</figure> TSV 채널이 베이스 다이에서 코어 다이로 신호를 올린다. SSD에서 컨트롤러와 낸드가 별도 칩이었던 것과 달리 HBF는 하나의 패키지 안에 다이로 적층된다. 컨트롤러의 역할이 축소된 채로 베이스 다이 안에 흡수된 구조다.
+
+성능 숫자도 짚어둔다. 호스트 채널 하나의 대역폭은 256GB/s이고 채널이 16개라 링크 총 원시 대역폭은 4096GB/s다. 프로토콜 효율 75%를 적용하면 유효 대역폭은 3072GB/s다. 스피드 그레이드는 셋인데 최대 사용자 대역폭이 각각 0.384, 1.536, 3.072TB/s다. 그레이드 3의 3.072TB/s는 유효 대역폭과 같다. 512GiB HBF 네 개를 한 호스트에 붙이면 2TiB가 되는데 이 그림이 규격이 드는 예다.
+
+<figure>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig02-system.png" alt="하나의 호스트에 네 개 HBF 칩셋이 연결되는 시스템 레벨 블록도. 각 HBF는 16개 호스트 채널을 가지고 512GiB 밀도다" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 2. 하나의 호스트에 HBF 네 개를 붙이는 시스템 레벨 예시</figcaption>
+</figure>
 
 ## 존 리맵핑은 주소를 바꾸지 데이터를 옮기지 않는다
 
@@ -64,8 +74,8 @@ AW는 쓰기 주소 채널이고 AR은 읽기 주소 채널이다. 관리 명령
 이 제약이 파일시스템의 순차 쓰기 계약과 정확히 같은 문제라는 게 흥미롭다. F2FS가 노드와 데이터를 로그 구조로 쓰는 이유, ZNS가 존별로 순차 쓰기를 요구하는 이유가 여기 그대로 재등장한다. HBF는 쓰기 오류 목록에서 블록 내 난수 쓰기 금지와 블록 내 순차 쓰기 요구를 명시한다. 페이지 0, 워드라인 0, 스트링 0부터 순서대로 써야 한다. 낸드의 물리 법칙은 버스가 바뀌지 않는다.
 
 <figure>
-<img src="/assets/images/posts/hbf-host-managed/fig2-zone-remapping.svg" alt="존 리맵핑이 하는 것은 주소 대응표 교환과 PEC 조회와 핫 존과 콜드 존의 스왑이고 안 하는 것은 데이터 복사와 유효 데이터 이동과 GC라는 비교" />
-<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 2. 리맵핑은 대응표만 바꾸고 데이터 복사는 호스트의 일이다</figcaption>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig46-zone-remap.png" alt="존 리맵핑 예시로 핫 존과 콜드 존의 물리 매핑이 바뀌는 모습" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 46. 존 리맵핑 예시로 대응표만 바뀌고 데이터는 옮겨지지 않는다</figcaption>
 </figure>
 
 존 크기에 정렬 조건이 붙는다. 존 크기는 코어 다이의 NAND 블록 크기의 배수여야 한다. 내 해석으로는 존 경계와 블록 경계가 어긋나면 한 블록이 두 존에 걸쳐 리맵핑 단위가 꼬이기 때문이다. 제품은 존 간 평균 PEC 차이에 상한을 둘 수도 있다. 지나친 스왑으로 마모 편차를 인위적으로 왔다 갔다 하는 것을 막는 장치로 읽힌다.
@@ -129,8 +139,8 @@ HBF의 최대 성능은 16개 UCIe 채널을 병렬로 쓸 때 나온다. 그런
 배치 전략의 대표 사례가 가중치와 KV 캐시의 채널 분할이다. 규격은 두 시나리오를 제시한다. 내구성 관점은 채널을 같은 크기의 두 그룹으로 나눠 한쪽에 가중치를 다른 쪽에 KV 캐시를 두고 가중치를 다시 쓸 일이 생기면 PEC가 낮은 그룹으로 이주한다. 호스트의 웨어 레벨링이 단순해진다. 용량 관점은 모델의 가중치 크기에 맞춰 채널 수를 임의로 정한다. 균일 분할이 아니므로 낭비 없이 가중치를 올리고 남는 자리에 캐시를 둔다. 내구성을 취할지 용량을 취할지의 선택이 파일시스템 설계자의 배치 정책과 같은 자리에 앉는다.
 
 <figure>
-<img src="/assets/images/posts/hbf-host-managed/fig3-channel-split.svg" alt="균일 분할은 채널을 같은 크기 둘로 나눠 가중치를 PEC 낮은 쪽으로 이주하고 비균일 분할은 채널 수를 모델 크기에 맞춰 남는 자리에 캐시를 둔다" />
-<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 3. 같은 16채널을 두고 내구성과 용량 중 어느 쪽을 최적할지 갈린다</figcaption>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig53-channel-split.png" alt="LLM 가중치와 KV 캐시 데이터를 채널 단위로 분할하는 예시" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 53. 가중치와 KV 캐시의 채널 분할 예시</figcaption>
 </figure>
 
 ## 은퇴 용량과 마모 지표

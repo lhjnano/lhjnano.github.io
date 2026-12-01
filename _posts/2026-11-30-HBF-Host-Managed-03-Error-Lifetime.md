@@ -116,6 +116,11 @@ HBF의 데이터는 스스로 좋은 상태를 유지하지 않는다. 매끄럽
 
 웨어 레벨링은 두 모드 중 하나만 켜도록 권장된다. 하나는 베이스 다이가 주도하는 방식이고 다른 하나는 호스트가 존 리맵핑으로 하는 방식이다. 두 모드가 공존하지 않는다는 점이 중요하다. 켜기 전에 정해야 하고 운용 중에는 바꾸지 않는다.
 
+<figure>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig46-zone-remap.png" alt="존 리맵핑 예시로 핫 존과 콜드 존의 물리 매핑이 바뀌는 모습" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 46. 존 리맵핑의 예시</figcaption>
+</figure>
+
 ### 수명의 회계
 
 마모 지표는 MMIO 레지스터에 있다. 0x144의 MAXPEC은 설계상 최대 프로그램·소거 횟수이고 0x148의 AVGPEC은 전체 블록의 현재 평균이다. 남은 수명은 동적 평균을 정적 최대와 비교해서 판단하는데 그 책임이 호스트에 있다. 신뢰성 표 33의 주석 2가 사용량이 한계에 가까워지면 적절한 조치를 취해야 한다고 명시한다.
@@ -131,6 +136,11 @@ HBF의 데이터는 스스로 좋은 상태를 유지하지 않는다. 매끄럽
 비트맵의 구조는 제품마다 다를 수 있지만 규격이 정하는 것은 조회 시점이다. 부팅할 때마다 다시 읽으라는 것이다. 부팅 사이에 블록이 더 은퇴했을 수 있으므로 지난 정보를 쓰면 안 된다는 뜻이다.
 
 ### 열 관리
+
+<figure>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig36-thermal.png" alt="온도 스로틀링 히스테리시스와 온도로 가열과 냉각에 따른 성능 수준 변화" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 36. 온도 스로틀링의 히스테리시스</figcaption>
+</figure>
 
 온도가 오르면 장치가 스스로를 보호하는데 Normal에서 Light Throttling과 Severe Throttling과 Shutdown의 단계로 진행된다. Normal 모드에서 Light Throttling과 Severe Throttling과 Shutdown의 단계로 스로틀링이 진행된다. Thermal Throttling 온도는 MMIO 레지스터(TTTEMP)에서 읽고 쓸 수 있다. 각 단계의 임계 온도는 제품이 정한다.
 
@@ -176,8 +186,8 @@ MoE에서는 전문가별 가중치를 별도 채널 그룹에 두는 전략이 
 시나리오 2는 비균일 분할로 용량을 취한다. 채널 수를 모델의 가중치 크기에 맞춰 정하고 남는 자리에 캐시를 둔다. 균일 분할이 아니므로 낭비 없이 가중치를 올린다.
 
 <figure>
-<img src="/assets/images/posts/hbf-host-managed/fig8-channel-split-detail.svg" alt="균일 분할은 채널을 같은 크기 두 그룹으로 나눠 가중치를 PEC 낮은 쪽으로 이주하고 비균일 분할은 채널 수를 모델 크기에 맞춰 남는 자리에 캐시를 둔다" />
-<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 3. 채널 분할의 두 시나리오는 내구성과 용량의 트레이드오프다</figcaption>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig53-channel-split.png" alt="균일 분할은 채널을 같은 크기 두 그룹으로 나눠 가중치를 PEC 낮은 쪽으로 이주하고 비균일 분할은 채널 수를 모델 크기에 맞춰 남는 자리에 캐시를 둔다" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 53. 가중치와 KV 캐시의 채널 분할 예시</figcaption>
 </figure>
 
 ### KV 캐시의 쓰기·읽기
@@ -185,6 +195,11 @@ MoE에서는 전문가별 가중치를 별도 채널 그룹에 두는 전략이 
 프리필에서 층마다 KV 캐시가 생성되고 디코드에서 이를 읽으며 다음 토큰을 만든다. 새 KV 캐시는 기존 캐시를 다시 읽어 만들어지므로 읽기와 쓰기가 섞이는 흐름이 반복된다. 이 흐름에서 배치가 지연을 좌우한다.
 
 규격은 호스트가 LLM 아키텍처를 잘 알아야 데이터 배치를 최적화할 수 있다고 기대한다. HBF는 하드웨어의 제어 지점을 제공하고 최적 활용은 호스트의 몫이라는 태도다. 층의 수와 시퀀스 길이와 배치 크기를 아는 주체가 배치를 설계한다는 요청이다.
+
+<figure>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig52-kv-cache.png" alt="KV 캐시 데이터 쓰기·읽기 예시로 층마다 생성되는 KV 캐시의 기록과 재사용이 호스트의 메모리 배치에 따라 성능이 달라지는 모습" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 52. KV 캐시의 쓰기·읽기 예시</figcaption>
+</figure>
 
 KV 캐시의 쓰기는 블록 내 순차 쓰기 계약과 짜임이 맞는다. 캐시가 시퀀스가 늘며 이어 붙이기로 쓰이는 append형 접근이므로 페이지 0부터 순서대로 쓰는 요구를 자연히 충족한다. 다만 갱신이 잦은 배치라면 재배치와 재작성을 호스트가 직접 설계해야 한다. HBF가 대신해 주는 작업이 없다. 오류 대응도 같은 맥락이다. 캐시의 어느 블록이 나빠지면 사본이 있으면 우회하고 없으면 서비스가 지연된다. KV 캐시의 사본을 어디에 둘지도 배치 전략의 일부다. 다른 매체에 둘 수도 있고 HBF 안의 다른 존에 둘 수도 있다. 규격이 권하는 것은 사본의 존재 자체이고 위치는 호스트가 정한다.
 

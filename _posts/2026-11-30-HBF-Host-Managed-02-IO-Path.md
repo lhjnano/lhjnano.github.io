@@ -19,8 +19,8 @@ HBF에서 주소는 두 층으로 나뉜다. 호스트가 보는 글로벌 주�
 채널 안에서는 또 하나의 층이 있다. UCIe 채널 안의 AXI 인터페이스는 가상이고 호스트는 워크로드에 맞게 여러 가상 AXI 인터페이스에 주소를 인터리빙한다. 채널의 용량은 고정이고 AXI 채널 수만큼 균등 분할된다. 인터리빙 세분화는 64바이트 배수다. 4KiB 인터리빙에서 네 AXI 포트가 모두 최대 대역폭으로 응답하면 HBF 최대 읽기 대역폭에 이른다.
 
 <figure>
-<img src="/assets/images/posts/hbf-host-managed/fig4-ga-la.svg" alt="글로벌 주소와 로컬 주소의 관계. 호스트가 보는 연속 주소 공간이 16개 UCIe 채널의 선형 로컬 주소로 쪼개지고 각 채널 안에서 AXI 포트로 다시 분할되는 모습" />
-<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 1. 호스트 소프트웨어가 글로벌 주소를 채널별 로컬 주소로 쪼개는 구조</figcaption>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig03-ga-la.png" alt="글로벌 주소와 로컬 주소의 관계. 호스트 전역 주소를 UCIe 채널별 로컬 주소로 나누는 소프트웨어 주소 매핑 구조" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 3. 전역 주소를 채널별 로컬 주소로 나누는 소프트웨어 매핑</figcaption>
 </figure>
 
 소프트웨어 관점을 정리하면 이렇다. 소프트웨어는 전역 주소를 포트별 로컬 주소로 나누고 포트 안에서는 연속 주소만 다룬다. 포트 아래의 물리 배치인 뱅크·다이·블록은 베이스 다이가 정한다. 호스트는 원하면 구성 레지스터에서 뱅크와 다이 정보를 읽을 수 있다. FTL의 논리-물리 대응이 소프트웨어로 올라왔지만 채널 아래는 여전히 장치가 관리하는 경계가 남는다.
@@ -33,6 +33,11 @@ HBF의 최대 성능은 모든 UCIe 채널을 병렬로 쓸 때 나온다. 그�
 
 이 식을 풀어서 읽으면 파일시스템의 스트라이프 크기와 같은 개념이다. RAID의 스트라이프가 디스크 수 곱하기 청크 크기이듯 HBF의 페이지가 채널 수 곱하기 4KiB 곱하기 N이다. 버퍼가 이보다 작으면 채널 병렬성을 전부 못 쓰고 크면 남는 분량이 다음 전송으로 넘어간다. 정확히 맞출 때 채널 전부가 한 번에 움직인다.
 
+<figure>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig39-page-distribute.png" alt="호스트 시스템 페이지에서 HBF 각 채널로 데이터가 분산되는 모습" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 39. 호스트 페이지가 각 채널로 분산되는 모습</figcaption>
+</figure>
+
 LLM 추론에서 이 인터리브가 실제로 어떻게 쓰이는지 규격이 예시를 준다. 모델을 적재할 때 데이터가 4KiB 곱하기 N 곱하기 16 크기로 모든 채널에 순차 기록된다. 추론 시점에 호스트가 이 페이지를 읽으면 전체가 하나의 HBF 읽기 지연 시간 안에 병렬로 접근된다. 수백 KiB를 한 번의 지연으로 얻는 것이다. 페이지마다 지연을 기다리는 순차 읽기와의 차이가 인터리빙의 이득이다.
 
 ## 64바이트와 선형성 조건
@@ -44,6 +49,11 @@ LLM 추론에서 이 인터리브가 실제로 어떻게 쓰이는지 규격이 
 반대로 이 규칙이 금지하는 것도 명확하다. 같은 주소를 두 번 넣는 것이나 하나를 빼먹는 것이다. 모임의 온전성이 유일한 조건이므로 배치를 짜는 소프트웨어는 이 검증만 하면 된다.
 
 규격이 드는 예시로 이해를 확정하자. 64바이트 분할에서 4KiB를 이루는 64개의 글로벌 주소가 로컬 주소와 대응한다. 이 64개 주소가 메모리의 서로 다른 곳에 흩어져 있어도 좋다. 예컨대 논리적 순서로 0번째 64바이트가 물리 주소 0x1000에, 1번째가 0x2000에, 2번째가 0x1500에 있어도 모여서 4KiB를 정확히 덮으면 유효하다. 다만 같은 주소가 두 번 나오거나 어느 하나가 빠지면 오류이다. 순서는 자유이고 집합으로서의 온전성이 유일한 요구라는 뜻이다.
+
+<figure>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig42-interleave.png" alt="4KiB가 HBF의 각 UCIe 채널로 인터리브되는 모습" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 42. 4KiB가 각 채널로 인터리브되는 모습</figcaption>
+</figure>
 
 이 자유도가 실제로 쓰이는 곳은 추론 파이프라인이다. 모델의 가중치 텐서들이 메모리에 연속적으로 놓이지 않는 경우는 흔하다. 텐서들이 단편화된 메모리에 흩어져 있어도 4KiB 단위로 모아서 HBF에 보낼 수 있다는 뜻이다. 스캐터-개더 리스트로 전송을 구성하면 메모리 단편화가 성능의 장애물이 되지 않는다.
 
@@ -108,8 +118,8 @@ UCIe 채널당 AXI 인터페이스는 1개, 2개 또는 4개로 구성할 수 �
 인터리빙의 세분화는 64바이트 배수다. 포트 수와 인터리빙 granularity의 곱이 채널의 병렬성을 정한다. 포트를 1개로 두고 granularity를 크게 잡으면 소프트웨어 관리가 단순해지지만 병렬성이 줄어든다. 포트를 4개로 늘리고 4KiB 인터리빙을 쓰면 관리 부담이 커지지만 대역폭이 최대가 된다. 이 균형점을 찾는 것이 읽기 경로 설계의 핵심이다. 파일시스템 블록 크기를 정하는 것과 같은 트레이드오프다.
 
 <figure>
-<img src="/assets/images/posts/hbf-host-managed/fig5-axi-interleave.svg" alt="UCIe 채널 내 4개 AXI 포트의 주소 인터리빙. 4KiB 인터리빙에서 네 포트가 고르게 주소를 나눠 가지면 최대 읽기 대역폭이 나오는 모습" />
-<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 2. 가상 AXI 포트에 주소를 인터리빙하는 구조</figcaption>
+<img src="/assets/images/posts/hbf-host-managed/spec-fig05-axi-interleave.png" alt="UCIe 채널 내 4개 AXI 포트의 주소 인터리빙. 4KiB 인터리빙에서 네 포트가 고르게 주소를 나눠 가지면 최대 읽기 대역폭이 나오는 모습" />
+<figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">규격 그림 5. AXI 포트에 주소를 인터리빙해 배정하는 옵션</figcaption>
 </figure>
 
 ## 스크래치패드 SRAM
