@@ -17,7 +17,7 @@ SSD를 뜯어본 적이 있다면 낸드 칩 옆에 붙은 작은 컴퓨터를 �
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">SSD의 PCB로 왼쪽 큰 칩이 컨트롤러이고 오른쪽 칩들이 NAND 플래시인데 컨트롤러가 이 칩들을 대신 관리해 준다. 사진 출처는 <a href="https://commons.wikimedia.org/wiki/File:OCZ_Agility_3_PCB.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
 </figure>
 
-HBF는 그 컴퓨터가 퇴사한 장치다.
+HBF는 컴퓨터라고 표현했던 컨트롤러가 퇴사한 장치다.
 
 HBF는 어떤 GC도 지원하지 않고 활성 데이터를 한 물리 위치에서 다른 위치로 옮기는 것도 지원하지 않는다. 지원하는 것은 주소 대응표를 바꾸는 리맵핑뿐이다. 데이터가 살아 있는 채로 스왑할 수 없다. 갱신도 이주도 압축 정리도 전부 호스트가 직접 읽고 써서 해야 한다.
 
