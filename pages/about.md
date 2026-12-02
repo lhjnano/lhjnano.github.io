@@ -25,6 +25,8 @@ permalink: /about/
 - **[OpenZFS](https://github.com/openzfs/zfs)**: 스토리지 백엔드의 결함 추적에서
   - [#18611](https://github.com/openzfs/zfs/pull/18611): 볼륨 생성 중 `EBUSY` 잠금 레이스 수정
   - [#18841](https://github.com/openzfs/zfs/pull/18841): zvol 사용 중 `zpool export`의 복구 불가 hang 수정
+  - [#19941](https://github.com/openzfs/zfs/pull/19941): dmu_send의 resume nvlist 메모리 누수 수정
+  - [#19950](https://github.com/openzfs/zfs/pull/19950): recv_incremental 오류 경로의 nvlist 메모리 누수 수정
 - **[resource-agents](https://github.com/ClusterLabs/resource-agents)**: HA 클러스터의 ZFS 펜싱에서
   - [#2206](https://github.com/ClusterLabs/resource-agents/pull/2206): start 반환 전 풀 상태 안정 대기
   - [#2213](https://github.com/ClusterLabs/resource-agents/pull/2213): monitor 실패 전 전이 상태 재조회
