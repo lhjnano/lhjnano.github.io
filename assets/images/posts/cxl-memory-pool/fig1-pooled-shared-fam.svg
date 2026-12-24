@@ -1,0 +1,55 @@
+<!-- 그림 1. 풀링 FAM과 공유 FAM의 구조 비교. 같은 장치, 같은 LD 분할에서 한 영역을 보는 호스트 수만 다르다 -->
+<!-- 패널 색은 hbf-host-managed fig1과 같다: 왼쪽 초록(#f0fdf4, #16a34a), 오른쪽 빨강(#fef2f2, #dc2626) -->
+<!-- 메모리 장치 상자는 점선 그룹 상자로 그린다. 실선 상자는 호스트 상자와 같은 패널의 형제 블록이 되어 세로 간격 25~30px 규칙에 걸린다 -->
+<!-- 양방향 화살표는 같은 선을 공유하는 두 path로 그린다: marker-start만 단 path(호스트 쪽 머리)와 marker-end만 단 path(LD 쪽 머리). 한 path에 마커를 둘 다 달면 시작점이 상자에서 11px 떨어져야 해서 5px 간격 규칙에 걸린다 -->
+<!-- 검증: node tools/svg-lint/bin/svg-lint.mjs assets/images/posts/cxl-memory-pool/fig1-pooled-shared-fam.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" role="img" aria-label="왼쪽 풀링 FAM 패널은 호스트 A가 LD 0에, 호스트 B가 LD 1에 각자 전용으로 연결되고, 오른쪽 공유 FAM 패널은 호스트 A와 호스트 B가 둘 다 같은 메모리 장치의 LD 0 공유 영역에 연결되며 LD 1에는 연결이 없고, 아래 밴드는 같은 장치를 같은 LD로 나눈 뒤 차이가 한 영역을 보는 호스트 수뿐이라는 요약을 담은 비교 도표.">
+<title>왼쪽 풀링 FAM 패널은 호스트 A가 LD 0에, 호스트 B가 LD 1에 각자 전용으로 연결되고, 오른쪽 공유 FAM 패널은 호스트 A와 호스트 B가 둘 다 같은 메모리 장치의 LD 0 공유 영역에 연결되며 LD 1에는 연결이 없고, 아래 밴드는 같은 장치를 같은 LD로 나눈 뒤 차이가 한 영역을 보는 호스트 수뿐이라는 요약을 담은 비교 도표.</title>
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="760" height="460" fill="#ffffff"/>
+<defs>
+<marker id="ah-green-cx1" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 L2 4 Z" fill="#16a34a"/></marker>
+<marker id="ah-green-cx1s" markerWidth="8" markerHeight="8" viewBox="-4 0 8 8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M-4 4 L4 0 L4 8 L2 4 Z" fill="#16a34a"/></marker>
+<marker id="ah-red-cx1" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 L2 4 Z" fill="#dc2626"/></marker>
+<marker id="ah-red-cx1s" markerWidth="8" markerHeight="8" viewBox="-4 0 8 8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M-4 4 L4 0 L4 8 L2 4 Z" fill="#dc2626"/></marker>
+</defs>
+<text x="380" y="33" font-size="14" fill="#2c3e50" text-anchor="middle" font-weight="700">풀링 FAM과 공유 FAM은 한 영역을 보는 호스트의 수로 갈린다</text>
+<rect x="25" y="70" width="340" height="302" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="195" y="96" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="700">풀링 FAM: 영역마다 한 호스트 전용</text>
+<rect x="45" y="230" width="300" height="99" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6,4"/>
+<path d="M126,171 L126,241" fill="none" stroke="#16a34a" stroke-width="1.5" marker-start="url(#ah-green-cx1s)"/>
+<path d="M126,165 L126,243" fill="none" stroke="#16a34a" stroke-width="1.5" marker-end="url(#ah-green-cx1)"/>
+<path d="M264,171 L264,241" fill="none" stroke="#16a34a" stroke-width="1.5" marker-start="url(#ah-green-cx1s)"/>
+<path d="M264,165 L264,243" fill="none" stroke="#16a34a" stroke-width="1.5" marker-end="url(#ah-green-cx1)"/>
+<rect x="71" y="126" width="110" height="34" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="126" y="146.85" font-size="11" fill="#2c3e50" text-anchor="middle">호스트 A</text>
+<rect x="209" y="126" width="110" height="34" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="264" y="146.85" font-size="11" fill="#2c3e50" text-anchor="middle">호스트 B</text>
+<text x="138" y="198.5" font-size="10" fill="#495057">전용</text>
+<text x="252" y="198.5" font-size="10" fill="#495057" text-anchor="end">전용</text>
+<rect x="71" y="254" width="110" height="34" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="126" y="274.85" font-size="11" fill="#2c3e50" text-anchor="middle">LD 0</text>
+<rect x="209" y="254" width="110" height="34" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="264" y="274.85" font-size="11" fill="#2c3e50" text-anchor="middle">LD 1</text>
+<text x="195" y="312.5" font-size="11" fill="#2c3e50" text-anchor="middle" font-weight="700">메모리 장치 (MLD)</text>
+<text x="195" y="353" font-size="11" fill="#495057" text-anchor="middle">LUN 마스킹과 같은 구조</text>
+<rect x="395" y="70" width="340" height="302" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="565" y="96" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="700">공유 FAM: 여러 호스트가 한 영역을 동시에</text>
+<rect x="415" y="230" width="300" height="99" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+<path d="M496,171 L496,241" fill="none" stroke="#dc2626" stroke-width="1.5" marker-start="url(#ah-red-cx1s)"/>
+<path d="M496,165 L496,243" fill="none" stroke="#dc2626" stroke-width="1.5" marker-end="url(#ah-red-cx1)"/>
+<path d="M634,171 L634,175 C634,209 524,209 524,243" fill="none" stroke="#dc2626" stroke-width="1.5" marker-start="url(#ah-red-cx1s)"/>
+<path d="M634,165 L634,175 C634,209 524,209 524,243" fill="none" stroke="#dc2626" stroke-width="1.5" marker-end="url(#ah-red-cx1)"/>
+<rect x="441" y="126" width="110" height="34" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="496" y="146.85" font-size="11" fill="#2c3e50" text-anchor="middle">호스트 A</text>
+<rect x="579" y="126" width="110" height="34" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="634" y="146.85" font-size="11" fill="#2c3e50" text-anchor="middle">호스트 B</text>
+<rect x="441" y="254" width="110" height="34" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="496" y="274.85" font-size="11" fill="#2c3e50" text-anchor="middle">LD 0 (공유 영역)</text>
+<rect x="579" y="254" width="110" height="34" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="634" y="274.85" font-size="11" fill="#2c3e50" text-anchor="middle">LD 1</text>
+<text x="565" y="312.5" font-size="11" fill="#2c3e50" text-anchor="middle" font-weight="700">메모리 장치 (MLD)</text>
+<text x="565" y="353" font-size="11" fill="#495057" text-anchor="middle">순서는 보장되지 않아서 상위 소프트웨어가 동기화한다</text>
+<rect x="25" y="400" width="710" height="38" rx="8" fill="#f0f4f8" stroke="#666666" stroke-width="1.5"/>
+<text x="380" y="422.85" font-size="11" fill="#495057" text-anchor="middle">같은 장치를 같은 LD로 나눈다. 다른 것은 한 영역을 몇 개 호스트가 보는가뿐이다</text>
+</svg>
