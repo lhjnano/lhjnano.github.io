@@ -3,7 +3,7 @@ layout: post
 title: "이더넷 뒤에 숨은 메모리 풀 (1/3): CMM-MP 장치가 주소를 나누는 방식 (수정중)"
 categories: [AI, Memory, Storage]
 description: "삼성 CMM-MP는 앞단을 CXL로 뒷단을 이더넷으로 잡고 메모리 풀 자체를 장치 안에 구현했다. 네 개의 서브시스템과 12비트 인덱스의 주소 매핑 표로 256 TB 논리 풀을 만드는 방식을 스토리지 관점으로 읽었다."
-keywords: [CMM-MP, CXL 메모리 풀링, 삼성 CMM, PAMT, 메모리 디스어그리게이션, Type 3 장치, 이더넷 패브릭, 스토리지]
+keywords: [CMM-MP, CXL 메모리 풀링, 삼성 CMM, PAMT, 메모리 디스어그리게이션, Type-3 장치, 이더넷 패브릭, 스토리지]
 toc: true
 toc_sticky: true
 ---
@@ -54,7 +54,7 @@ toc_sticky: true
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">논문 그림 1. CXL 인터페이스와 이더넷 포트 두 개를 함께 단 CMM-MP 장치</figcaption>
 </figure>
 
-CMM-MP는 CXL Type 3 메모리 장치인데 Type 3는 호스트 메모리 확장 전용 장치 유형이다. 장치는 CXL 엔드포인트 호스트 인터페이스와 로컬 DRAM, 메모리 풀링 로직, 네트워크 포트로 구성되고 풀링 로직은 주소 변환과 풀 구성, 백엔드 네트워크 인터페이스 위의 신뢰적 데이터 전송을 품는다. 풀 전체가 로컬 호스트에 하나의 논리적 시스템 메모리 주소 범위로 노출된다.
+CMM-MP는 CXL Type-3 메모리 장치인데 Type-3는 호스트 메모리 확장 전용 장치 유형이다. 장치는 CXL 엔드포인트 호스트 인터페이스와 로컬 DRAM, 메모리 풀링 로직, 네트워크 포트로 구성되고 풀링 로직은 주소 변환과 풀 구성, 백엔드 네트워크 인터페이스 위의 신뢰적 데이터 전송을 품는다. 풀 전체가 로컬 호스트에 하나의 논리적 시스템 메모리 주소 범위로 노출된다.
 
 <figure>
 <img src="/assets/images/posts/samsung-cmm/paper-fig02.png" alt="CMM-MP 장치의 블록도로 CXL 엔드포인트 뒤에 풀 맵과 데이터 전송 로직과 이더넷 MAC 두 개와 DDR 메모리가 이어진다" />
@@ -118,7 +118,7 @@ CXL 서브시스템은 호스트의 메모리 읽기와 쓰기 요청을 받아 
 
 ## 호스트가 보는 풀
 
-CMM-MP는 풀 메모리를 CXL Type 3 NUMA 메모리로 호스트에 알리는데 NUMA는 접근 지연이 균일하지 않은 메모리 노드 구성을 뜻한다. 호스트는 풀링과 공유와 둘을 함께 쓰는 모드로 장치를 메모리 자원으로 쓴다. 풀링 모드에서는 풀 메모리 전부 또는 일부를 하나 이상의 호스트에 배타적으로 할당하고 여러 호스트가 각자 할당받은 메모리에 동시에 접근한다. 공유 모드에서는 할당된 풀 메모리 주소 범위를 여러 호스트가 동시에 접근한다. 두 모드의 경계를 긋는 문장을 논문에서 그대로 인용한다.
+CMM-MP는 풀 메모리를 CXL Type-3 NUMA 메모리로 호스트에 알리는데 NUMA는 접근 지연이 균일하지 않은 메모리 노드 구성을 뜻한다. 호스트는 풀링과 공유와 둘을 함께 쓰는 모드로 장치를 메모리 자원으로 쓴다. 풀링 모드에서는 풀 메모리 전부 또는 일부를 하나 이상의 호스트에 배타적으로 할당하고 여러 호스트가 각자 할당받은 메모리에 동시에 접근한다. 공유 모드에서는 할당된 풀 메모리 주소 범위를 여러 호스트가 동시에 접근한다. 두 모드의 경계를 긋는 문장을 논문에서 그대로 인용한다.
 
 "When pool memory is used as shared memory, CMM-MP devices guarantee atomicity of host accesses, but not the order of execution of host requests."
 
