@@ -1,0 +1,33 @@
+<!-- 그림 4. 잘 만든 것과 남은 것은 다르다. 세 줄에 왼쪽 초록 상자는 잘 만든 것, 오른쪽 회색 상자는 남은 것이고 가운데 화살표로 이어진다 -->
+<!-- 검증: node tools/svg-lint/bin/svg-lint.mjs assets/images/posts/who-was-i-2026/fig06-made-vs-remained.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" width="760" role="img" aria-label="세 줄로 된 비교 도표. 왼쪽 초록 상자는 잘 만든 것과 그 흠, 오른쪽 회색 상자는 결국 남은 것이고 가운데 화살표로 이어진다. 아래 작은 글자는 누가 쓸지, 누가 맡을지, 이미 있는지를 시작할 때 물었어야 했다는 것이다.">
+<title>세 줄로 된 비교 도표. 왼쪽 초록 상자는 잘 만든 것과 그 흠, 오른쪽 회색 상자는 결국 남은 것이고 가운데 화살표로 이어진다. 아래 작은 글자는 누가 쓸지, 누가 맡을지, 이미 있는지를 시작할 때 물었어야 했다는 것이다.</title>
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="760" height="322" fill="#ffffff"/>
+<defs>
+<marker id="arrow-f04" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 L2 4 Z" fill="#8b949e"/></marker>
+</defs>
+<text x="380" y="32" font-size="14" fill="#2c3e50" text-anchor="middle" font-weight="700">잘 만든 것과 남은 것은 다르다</text>
+<!-- 1줄: 상자 y=60, 높이 52, 왼쪽 24~390, 오른쪽 418~736 -->
+<rect x="24" y="60" width="366" height="52" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="207" y="79" font-size="12" fill="#2c3e50" text-anchor="middle">꼬리표 색인, 찾기는 빨라졌다</text>
+<text x="207" y="101" font-size="10" fill="#546e7a" text-anchor="middle">쓰는 속도 29% 떨어짐, Lustre에는 같은 구조 불가</text>
+<path d="M395,86 L407,86" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f04)"/>
+<rect x="418" y="60" width="318" height="52" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="577" y="90.2" font-size="12" fill="#495057" text-anchor="middle">측정 기록과 문서</text>
+<!-- 2줄: 상자 y=140 -->
+<rect x="24" y="140" width="366" height="52" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="207" y="159" font-size="12" fill="#2c3e50" text-anchor="middle">작업 오케스트레이터, 15.8초가 0.87초</text>
+<text x="207" y="181" font-size="10" fill="#546e7a" text-anchor="middle">맡을 사람과 도입 경로가 없었음</text>
+<path d="M395,166 L407,166" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f04)"/>
+<rect x="418" y="140" width="318" height="52" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="577" y="170.2" font-size="12" fill="#495057" text-anchor="middle">기각</text>
+<!-- 3줄: 상자 y=220 -->
+<rect x="24" y="220" width="366" height="52" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="207" y="239" font-size="12" fill="#2c3e50" text-anchor="middle">KV 캐시 저장소 시제품</text>
+<text x="207" y="261" font-size="10" fill="#546e7a" text-anchor="middle">장애 때 이득 2~12%p, 같은 생각이 이미 공개 제안으로 있었음</text>
+<path d="M395,246 L407,246" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f04)"/>
+<rect x="418" y="220" width="318" height="52" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="577" y="250.2" font-size="12" fill="#495057" text-anchor="middle">문서로 남음</text>
+<text x="380" y="295" font-size="10" fill="#495057" text-anchor="middle">누가 쓸지, 누가 맡을지, 이미 있는지를 시작할 때 물었어야 했다</text>
+</svg>

@@ -1,0 +1,35 @@
+<!-- 그림 9. 세 질문(누가 쓰는지, 누가 맡을지, 이미 있는지)은 세 가지 일이 끝난 뒤에야 나왔다. 위 점선 그룹은 세 질문, 아래 회색 상자는 세 가지 일, 화살표는 일에서 질문으로 늦게 올라간 길 -->
+<!-- 검증: node tools/svg-lint/bin/svg-lint.mjs assets/images/posts/who-was-i-2026/fig12-ask-before-start.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 738 246" width="738" role="img" aria-label="위쪽 점선 그룹에 든 파란 상자 세 개는 누가 쓰는지, 누가 맡을지, 이미 있는지라는 세 질문이고, 아래쪽 회색 상자 세 개는 세 가지 일이다. 각 일에서 질문으로 늦게 물었다는 화살표가 올라가고, 일들은 각각 12월 17일에 직접 닫았거나 기각됐거나 자리를 다시 잡았다.">
+<title>위쪽 점선 그룹에 든 파란 상자 세 개는 누가 쓰는지, 누가 맡을지, 이미 있는지라는 세 질문이고, 아래쪽 회색 상자 세 개는 세 가지 일이다. 각 일에서 질문으로 늦게 물었다는 화살표가 올라가고, 일들은 각각 12월 17일에 직접 닫았거나 기각됐거나 자리를 다시 잡았다.</title>
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="738" height="246" fill="#ffffff"/>
+<defs>
+<marker id="arrow-f09" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 L2 4 Z" fill="#8b949e"/></marker>
+</defs>
+<text x="369" y="32" font-size="14" fill="#2c3e50" text-anchor="middle" font-weight="700">세 질문은 2026년에는 일이 끝난 뒤에야 나왔다</text>
+<!-- 질문 그룹: x=22, y=52, width=694, height=68, 안쪽 여백 16 -->
+<rect x="22" y="52" width="694" height="68" rx="10" fill="none" stroke="#78909c" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="38" y="68" width="202" height="36" rx="8" fill="#e3f2fd" stroke="#1976d2" stroke-width="1.5"/>
+<text x="139" y="90.2" font-size="12" fill="#1565c0" text-anchor="middle">누가 쓰는지</text>
+<rect x="268" y="68" width="202" height="36" rx="8" fill="#e3f2fd" stroke="#1976d2" stroke-width="1.5"/>
+<text x="369" y="90.2" font-size="12" fill="#1565c0" text-anchor="middle">누가 맡을지</text>
+<rect x="498" y="68" width="202" height="36" rx="8" fill="#e3f2fd" stroke="#1976d2" stroke-width="1.5"/>
+<text x="599" y="90.2" font-size="12" fill="#1565c0" text-anchor="middle">이미 있는지</text>
+<!-- 화살표: 아래 상자 위변(162)에서 5px, 위 상자 아래변(104)에서 11px -->
+<path d="M139,157 L139,115" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f09)"/>
+<path d="M369,157 L369,115" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f09)"/>
+<path d="M599,157 L599,115" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f09)"/>
+<text x="151" y="143.5" font-size="10" fill="#dc2626">늦게 물었다</text>
+<text x="381" y="143.5" font-size="10" fill="#dc2626">늦게 물었다</text>
+<text x="611" y="143.5" font-size="10" fill="#dc2626">늦게 물었다</text>
+<rect x="38" y="162" width="202" height="36" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="139" y="183.85" font-size="11" fill="#2c3e50" text-anchor="middle">ZFS 변경 기록 기능 제안, 10월 16일</text>
+<rect x="268" y="162" width="202" height="36" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="369" y="183.85" font-size="11" fill="#2c3e50" text-anchor="middle">작업 오케스트레이터, 9월에서 10월</text>
+<rect x="498" y="162" width="202" height="36" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="599" y="183.85" font-size="11" fill="#2c3e50" text-anchor="middle">복제 방식 비교 시연, 11월</text>
+<text x="139" y="221.5" font-size="10" fill="#495057" text-anchor="middle">12월 17일에 직접 닫았다</text>
+<text x="369" y="221.5" font-size="10" fill="#495057" text-anchor="middle">기각됐다</text>
+<text x="599" y="221.5" font-size="10" fill="#495057" text-anchor="middle">자리를 다시 잡았다</text>
+</svg>

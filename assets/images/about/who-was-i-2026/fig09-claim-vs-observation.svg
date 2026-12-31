@@ -1,0 +1,29 @@
+<!-- 그림 7. 주장과 관측을 가르는 사람. 왼쪽의 주장 상자는 내려놓았다고 적히고, 관측 상자에서 받아들여졌다는 화살표가 오른쪽 점선 그룹 한 겹씩 내려간 길의 세 상자로 이어진다 -->
+<!-- 검증: node tools/svg-lint/bin/svg-lint.mjs assets/images/posts/who-was-i-2026/fig09-claim-vs-observation.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 299" width="710" role="img" aria-label="주장 상자는 내려놓았다고 적히고, 관측 상자에서 받아들여졌다는 화살표가 오른쪽의 점선 그룹으로 이어진다. 그룹 안에는 첫 번째 겹인 우리 서버만 피해 가는 방법, 두 번째 겹인 커널, 세 번째 겹인 진짜 틀린 자리가 차례로 쌓여 있다.">
+<title>주장 상자는 내려놓았다고 적히고, 관측 상자에서 받아들여졌다는 화살표가 오른쪽의 점선 그룹으로 이어진다. 그룹 안에는 첫 번째 겹인 우리 서버만 피해 가는 방법, 두 번째 겹인 커널, 세 번째 겹인 진짜 틀린 자리가 차례로 쌓여 있다.</title>
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="710" height="299" fill="#ffffff"/>
+<defs>
+<marker id="arrow-f7" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 L2 4 Z" fill="#1565c0"/></marker>
+</defs>
+<text x="355" y="33" font-size="14" fill="#2c3e50" text-anchor="middle" font-weight="700">주장을 내려놓고 관측만 들고 가서 세 번째 겹까지 내려갔다</text>
+<rect x="374" y="64" width="312" height="212" rx="10" fill="none" stroke="#78909c" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="384" y="80" font-size="11" fill="#546e7a">한 겹씩 내려간 길</text>
+<rect x="24" y="100" width="250" height="52" rx="8" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+<text x="149" y="119.5" font-size="12" fill="#546e7a" text-anchor="middle" font-weight="700">주장</text>
+<text x="149" y="139.5" font-size="10" fill="#546e7a" text-anchor="middle">근본은 NFS 소스에 있다</text>
+<text x="149" y="176" font-size="10" fill="#546e7a" text-anchor="middle">내려놓았다</text>
+<rect x="24" y="198" width="250" height="68" rx="8" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+<text x="149" y="218" font-size="12" fill="#2c3e50" text-anchor="middle" font-weight="700">관측</text>
+<text x="149" y="238" font-size="10" fill="#495057" text-anchor="middle">준비됐다는 알림이 준비보다</text>
+<text x="149" y="253" font-size="10" fill="#495057" text-anchor="middle">0.032초 먼저 나왔다</text>
+<rect x="390" y="100" width="280" height="36" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="530" y="122.2" font-size="12" fill="#2c3e50" text-anchor="middle">첫 번째 겹, 우리 서버만 피해 가는 방법</text>
+<rect x="390" y="162" width="280" height="36" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="530" y="184.2" font-size="12" fill="#2c3e50" text-anchor="middle">두 번째 겹, 커널</text>
+<rect x="390" y="224" width="280" height="36" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="530" y="246.2" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="700">세 번째 겹, 진짜 틀린 자리</text>
+<path d="M279,232 L363,232" fill="none" stroke="#1565c0" stroke-width="1.5" marker-end="url(#arrow-f7)"/>
+<text x="321" y="218" font-size="11" fill="#1565c0" text-anchor="middle">받아들여졌다</text>
+</svg>

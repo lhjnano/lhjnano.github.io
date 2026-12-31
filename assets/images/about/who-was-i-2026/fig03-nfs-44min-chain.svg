@@ -1,0 +1,43 @@
+<!-- 그림 3. 44분 멈춤은 왼쪽 네 상자의 인과 사슬로 이어지고, 오른쪽 점선 그룹은 고칠 자리를 찾아 내려간 세 겹이다. 커널 상자에서 세 번째 겹 상자로 화살표 하나가 가고, 맨 아래에는 고친 뒤의 알림 시점이 적혀 있다 -->
+<!-- 검증: node tools/svg-lint/bin/svg-lint.mjs assets/images/about/who-was-i-2026/fig03-nfs-44min-chain.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" role="img" aria-label="왼쪽은 자동 업데이트 재시작부터 44분 멈춤까지 이어지는 네 상자의 인과 사슬이고, 오른쪽 점선 그룹에는 고칠 자리를 찾아 내려간 첫 번째 겹, 두 번째 겹, 세 번째 겹이 쌓여 있다. 커널 상자에서 세 번째 겹으로 화살표가 가고, 맨 아래에는 고친 뒤에는 알림이 준비보다 0.001초 뒤에 나간다고 적혀 있다.">
+<title>왼쪽은 자동 업데이트 재시작부터 44분 멈춤까지 이어지는 네 상자의 인과 사슬이고, 오른쪽 점선 그룹에는 고칠 자리를 찾아 내려간 첫 번째 겹, 두 번째 겹, 세 번째 겹이 쌓여 있다. 커널 상자에서 세 번째 겹으로 화살표가 가고, 맨 아래에는 고친 뒤에는 알림이 준비보다 0.001초 뒤에 나간다고 적혀 있다.</title>
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="720" height="440" fill="#ffffff"/>
+<defs>
+<marker id="arrow-f03c" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 L2 4 Z" fill="#8b949e"/></marker>
+</defs>
+<text x="360" y="32" font-size="14" fill="#2c3e50" text-anchor="middle" font-weight="700">44분 멈춤은 세 겹을 내려가서 찾았다</text>
+<!-- 왼쪽 인과 사슬: 상자 x=22, width=290, height=56, y=82, 166, 250, 334. 두 줄 12px, 줄 간격 18 -->
+<rect x="22" y="82" width="290" height="56" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="167" y="105.2" font-size="12" fill="#2c3e50" text-anchor="middle">자동 업데이트가</text>
+<text x="167" y="123.2" font-size="12" fill="#2c3e50" text-anchor="middle">서비스 스물한 개를 한꺼번에 재시작</text>
+<path d="M167,143 L167,155" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f03c)"/>
+<rect x="22" y="166" width="290" height="56" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="167" y="189.2" font-size="12" fill="#2c3e50" text-anchor="middle">도우미 프로그램은</text>
+<text x="167" y="207.2" font-size="12" fill="#2c3e50" text-anchor="middle">아직 준비 중이었다</text>
+<path d="M167,227 L167,239" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f03c)"/>
+<rect x="22" y="250" width="290" height="56" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="167" y="273.2" font-size="12" fill="#2c3e50" text-anchor="middle">커널은 대답을 1초만 기다리다</text>
+<text x="167" y="291.2" font-size="12" fill="#2c3e50" text-anchor="middle">포기했다</text>
+<path d="M167,311 L167,323" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f03c)"/>
+<rect x="22" y="334" width="290" height="56" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="167" y="357.2" font-size="12" fill="#2c3e50" text-anchor="middle">한 번 포기하면</text>
+<text x="167" y="375.2" font-size="12" fill="#2c3e50" text-anchor="middle">손대기 전까지 그대로, 44분 멈춤</text>
+<!-- 오른쪽 점선 그룹: x=342, y=52, width=356, height=276, 안쪽 여백 16, 제목 구역 32. 안 상자 x=358, width=324 -->
+<rect x="342" y="52" width="356" height="276" rx="10" fill="none" stroke="#78909c" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="352" y="66" font-size="11" fill="#546e7a" font-weight="700">고칠 자리를 찾아 내려간 길</text>
+<rect x="358" y="84" width="324" height="52" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="520" y="105.35" font-size="12" fill="#2c3e50" text-anchor="middle" font-weight="700">첫 번째 겹</text>
+<text x="520" y="122.35" font-size="10" fill="#495057" text-anchor="middle">우리 서버만 피해 가기</text>
+<rect x="358" y="164" width="324" height="52" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="520" y="185.35" font-size="12" fill="#2c3e50" text-anchor="middle" font-weight="700">두 번째 겹</text>
+<text x="520" y="202.35" font-size="10" fill="#495057" text-anchor="middle">커널</text>
+<rect x="358" y="244" width="324" height="68" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="520" y="265.85" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="700">세 번째 겹</text>
+<text x="520" y="282.85" font-size="10" fill="#dc2626" text-anchor="middle">진짜 틀린 자리</text>
+<text x="520" y="297.85" font-size="10" fill="#495057" text-anchor="middle">준비됐다는 알림이 실제 준비보다 0.032초 먼저 나왔다</text>
+<!-- 커널 상자(오른쪽 변 312)에서 세 번째 겹 상자(왼쪽 변 358)로. 두 상자의 세로 중심은 278 -->
+<path d="M317,278 L347,278" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f03c)"/>
+<text x="360" y="414" font-size="10" fill="#495057" text-anchor="middle">고친 뒤에는 알림이 준비보다 0.001초 뒤에 나간다</text>
+</svg>

@@ -1,0 +1,34 @@
+<!-- 그림 12. 2026년에는 만들기, 측정 다음에야 질문이 나왔고, 2027년에는 세 물음을 만들기와 측정 앞에 둔다. 두 줄의 상자는 가로 화살표로 잇고, 세 물음의 작은 글자는 두 줄로 나누었다 -->
+<!-- 검증: node tools/svg-lint/bin/svg-lint.mjs assets/images/posts/who-was-i-2026/fig15-next-year.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 705 248" width="705" role="img" aria-label="2026년 줄은 만들기, 측정, 질문 순서로 이어지고 질문 상자는 빨간 테두리에 늦게라고 적혀 있으며, 2027년 줄은 세 물음 상자가 앞에 와서 만들기와 측정으로 이어진다. 세 물음은 고치기 전에도 되는지, 어디서 쟀는지, 누가 쓰고 누가 맡을지이다.">
+<title>2026년 줄은 만들기, 측정, 질문 순서로 이어지고 질문 상자는 빨간 테두리에 늦게라고 적혀 있으며, 2027년 줄은 세 물음 상자가 앞에 와서 만들기와 측정으로 이어진다. 세 물음은 고치기 전에도 되는지, 어디서 쟀는지, 누가 쓰고 누가 맡을지이다.</title>
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="705" height="248" fill="#ffffff"/>
+<defs>
+<marker id="arrow-f12" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 L2 4 Z" fill="#8b949e"/></marker>
+</defs>
+<text x="385" y="32" font-size="14" fill="#2c3e50" text-anchor="middle" font-weight="700">내년에는 세 물음을 일의 앞쪽에서 던진다</text>
+<!-- 2026년 줄: 상자 y=62, height=68, x=87, 295, 503 -->
+<text x="22" y="100.2" font-size="12" fill="#2c3e50" font-weight="700">2026년</text>
+<rect x="87" y="62" width="180" height="68" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="177" y="100.2" font-size="12" fill="#2c3e50" text-anchor="middle">만들기</text>
+<path d="M272,96 L284,96" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f12)"/>
+<rect x="295" y="62" width="180" height="68" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="385" y="100.2" font-size="12" fill="#2c3e50" text-anchor="middle">측정</text>
+<path d="M480,96 L492,96" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f12)"/>
+<rect x="503" y="62" width="180" height="68" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="593" y="90.85" font-size="12" fill="#2c3e50" text-anchor="middle">질문</text>
+<text x="593" y="108.85" font-size="10" fill="#dc2626" text-anchor="middle">늦게</text>
+<!-- 2027년 줄: 상자 y=158, height=68 -->
+<text x="22" y="196.2" font-size="12" fill="#2c3e50" font-weight="700">2027년</text>
+<rect x="87" y="158" width="180" height="68" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="177" y="179.85" font-size="12" fill="#2c3e50" text-anchor="middle">세 물음</text>
+<text x="177" y="196.85" font-size="10" fill="#495057" text-anchor="middle">고치기 전에도 되는지, 어디서 쟀는지,</text>
+<text x="177" y="211.85" font-size="10" fill="#495057" text-anchor="middle">누가 쓰고 누가 맡을지</text>
+<path d="M272,192 L284,192" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f12)"/>
+<rect x="295" y="158" width="180" height="68" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="385" y="196.2" font-size="12" fill="#2c3e50" text-anchor="middle">만들기</text>
+<path d="M480,192 L492,192" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-f12)"/>
+<rect x="503" y="158" width="180" height="68" rx="8" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="593" y="196.2" font-size="12" fill="#2c3e50" text-anchor="middle">측정</text>
+</svg>
