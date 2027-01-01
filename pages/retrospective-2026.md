@@ -146,9 +146,5 @@ permalink: /about/retrospective/2026/
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 7. 지금까지 익힌 것과 내년 몫을 나란히 놓았습니다.</figcaption>
 </figure>
 
-이 결론에는 단서를 둡니다. 해석이 섞인 결론이라 내년 이맘때 다시 맞춰 볼 생각입니다. 축을 나눈 것도 장면을 축에 배정한 것도 돌아보는 쪽의 읽기이고, 겪은 쪽은 그 축을 몰랐습니다. 다만 돌아보는 쪽에서 쓸 수 있는 가장 짧은 기준은 한 문장이라고 생각합니다. **AI 없이 제 입으로 설명할 수 있는 것만이 커리어로 남습니다.** 경험이 될지는 내년에 비슷한 자리에 다시 섰을 때 알게 될 것입니다.
-
-장면과 인용은 올해 남긴 대화와 작업 기록에서 가져왔고, 달라진 것에 대한 읽기는 해석입니다. 인용은 당시 직접 입력한 말이며 오타만 고쳤습니다.
-
 [맥킨지]: https://www.mckinsey.com/featured-insights/mckinsey-explainers/ai-powered-software-development-how-technology-is-rewriting-the-rules
 [앤드류 응]: https://yeongjun-site.vercel.app/writing/andrew-ng-ai-engineering-skills-map-overview
