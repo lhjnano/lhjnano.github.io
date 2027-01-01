@@ -46,8 +46,8 @@ permalink: /about/retrospective/2026/
 
 이날의 일을 처음부터 끝까지 줄로 놓고 보면 어디가 겉으로 보인 증상이고 어디가 진짜 틀린 자리인지가 보입니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig01-nfs-44min.png" alt="왼쪽 위 흐름은 자동 업데이트가 서비스 스물한 개를 한꺼번에 재시작하고, 도우미 프로그램이 아직 준비 중인데 커널이 대답을 1초만 기다리다 포기해 손대기 전까지 44분이 멈춘 네 단계입니다. 아래 흐름은 고칠 자리를 찾아 내려간 길로, 첫 번째 겹 우리 서버만 피해 가기, 두 번째 겹 커널, 세 번째 겹 진짜 틀린 자리에 준비됐다는 알림이 실제 준비보다 0.032초 먼저 나갔다는 것이 적혀 있고, 고친 뒤에는 알림이 준비보다 0.001초 뒤에 나간다고 끝납니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig01-nfs-44min.png" alt="왼쪽 위 흐름은 자동 업데이트가 서비스 스물한 개를 한꺼번에 재시작하고, 도우미 프로그램이 아직 준비 중인데 커널이 대답을 1초만 기다리다 포기해 손대기 전까지 44분이 멈춘 네 단계입니다. 아래 흐름은 고칠 자리를 찾아 내려간 길로, 첫 번째 겹 우리 서버만 피해 가기, 두 번째 겹 커널, 세 번째 겹 진짜 틀린 자리에 준비됐다는 알림이 실제 준비보다 0.032초 먼저 나갔다는 것이 적혀 있고, 고친 뒤에는 알림이 준비보다 0.001초 뒤에 나간다고 끝납니다" width="800" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 1. 44분 멈춤은 세 겹을 내려가서 찾았다</figcaption>
 </figure>
 
@@ -65,8 +65,8 @@ permalink: /about/retrospective/2026/
 
 세 사례를 한 그림에 놓으면 증상이 보인 층과 원인이 있던 층이 서로 다르다는 것이 한눈에 보입니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig02-symptom-cause.png" alt="위쪽 증상이 보인 층에 versitygw의 느린 S3 업로드, CSI의 볼륨 생성 실패, NFS의 파일 서버 44분 멈춤이 있고, 아래쪽 원인이 있던 층에 디스크의 4KB 분할, CPU가 둘뿐인 시험 컴퓨터, 재시작이 번져 생긴 커널의 1초 경합이 있습니다. 세 화살표가 각 증상에서 아래 원인으로 내려가고 원인은 한 층 아래라고 적혀 있습니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig02-symptom-cause.png" alt="위쪽 증상이 보인 층에 versitygw의 느린 S3 업로드, CSI의 볼륨 생성 실패, NFS의 파일 서버 44분 멈춤이 있고, 아래쪽 원인이 있던 층에 디스크의 4KB 분할, CPU가 둘뿐인 시험 컴퓨터, 재시작이 번져 생긴 커널의 1초 경합이 있습니다. 세 화살표가 각 증상에서 아래 원인으로 내려가고 원인은 한 층 아래라고 적혀 있습니다" width="800" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 2. 증상이 보인 층과 원인이 있던 층이 다릅니다.</figcaption>
 </figure>
 
@@ -74,8 +74,8 @@ permalink: /about/retrospective/2026/
 
 파일 서버가 멈췄을 때의 0.032초가 이 모양의 첫 사례입니다. 도우미 프로그램이 준비를 마치기 전에 준비됐다고 알리고 있었고, 그 사이가 0.032초였다. 고친 뒤에는 알림이 실제 준비보다 0.001초 뒤로 밀렸습니다. 간격은 실제 비율이 아니지만, 순서가 뒤집혔다는 것은 그림 한 장으로 말할 수 있었습니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig03-ready-signal.png" alt="도우미 프로그램과 커널의 순서도입니다. 고치기 전에는 준비됐다고 알림이 먼저 가고 0.032초 동안 빈 구간이 지난 뒤에 실제로 준비됨이 옵니다. 고친 뒤에는 실제로 준비됨 구간 안에서 준비보다 0.001초 뒤에 알림이 나갑니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig03-ready-signal.png" alt="도우미 프로그램과 커널의 순서도입니다. 고치기 전에는 준비됐다고 알림이 먼저 가고 0.032초 동안 빈 구간이 지난 뒤에 실제로 준비됨이 옵니다. 고친 뒤에는 실제로 준비됨 구간 안에서 준비보다 0.001초 뒤에 알림이 나갑니다" width="689" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 3. 준비됐다는 신호가 실제 준비보다 먼저 나갔습니다.</figcaption>
 </figure>
 
@@ -101,8 +101,8 @@ ZFS에 파일 변경 기록 기능을 제안했습니다. 다른 운영체제까
 
 잘 만든 것과 남은 것을 나란히 놓으면 차이가 어디서 나는지가 보입니다. 셋 다 숫자는 좋았습니다. 그런데 셋 다 누가 쓰고 누가 맡을지가 비어 있었습니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig04-made-vs-remained.png" alt="꼬리표 색인, 작업 오케스트레이터, KV 캐시 저장소 시제품이 잘 만든 것으로 왼쪽에 있고, 오른쪽의 측정 기록과 문서, 기각, 문서로 남음으로 흐릅니다. 흐름 라벨은 누가 쓸지, 누가 맡을지, 이미 있는지입니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig04-made-vs-remained.png" alt="꼬리표 색인, 작업 오케스트레이터, KV 캐시 저장소 시제품이 잘 만든 것으로 왼쪽에 있고, 오른쪽의 측정 기록과 문서, 기각, 문서로 남음으로 흐릅니다. 흐름 라벨은 누가 쓸지, 누가 맡을지, 이미 있는지입니다" width="668" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 4. 잘 만든 것과 남은 것은 다릅니다.</figcaption>
 </figure>
 
@@ -146,8 +146,8 @@ ZFS에 파일 변경 기록 기능을 제안했습니다. 다른 운영체제까
 
 세 장면을 한 줄에 놓으면 같은 말이 어디에서 쓰였는지가 보입니다. 처음에는 남의 설명을 못 알아들은 나를 위해 그 말을 썼고, 그다음에는 내 수정을 남에게 설명해야 하는 나를 위해 썼고, 나중에는 문서를 완성하기 위해 상대를 다시 물을 때 썼습니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig05-say-dont-know.png" alt="방어, 점검, 질문 세 상태가 왼쪽에서 오른쪽으로 이어집니다. 방어는 남의 설명을 못 알아들었고, 점검은 내 수정을 남에게 설명해야 했고, 질문은 문서를 완성하다가 상대를 다시 물었습니다. 상태 사이는 그림을 받고 이해한 뒤, 글을 쓰다가입니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig05-say-dont-know.png" alt="방어, 점검, 질문 세 상태가 왼쪽에서 오른쪽으로 이어집니다. 방어는 남의 설명을 못 알아들었고, 점검은 내 수정을 남에게 설명해야 했고, 질문은 문서를 완성하다가 상대를 다시 물었습니다. 상태 사이는 그림을 받고 이해한 뒤, 글을 쓰다가입니다" width="800" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 5. 모른다는 같은 말이 쓰임을 옮겨 갔습니다.</figcaption>
 </figure>
 
@@ -163,8 +163,8 @@ ZFS에 파일 변경 기록 기능을 제안했습니다. 다른 운영체제까
 
 이렇게 생긴 시험을 어떻게 고칠지는 두 칸짜리 표로 그려서 정리했습니다. 고치기 전 코드에서도 통과하는 시험은 아무것도 증명하지 못합니다. 고치기 전에 실패하고 고친 뒤에 통과하는 시험만이 내 수정을 증명합니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig06-doubt-passing.png" alt="시험을 루트로 한 트리입니다. AI가 만든 시험은 고치기 전 코드와 고친 뒤 코드 모두에서 통과해 고쳤는지 알 수 없고, 필요한 시험은 고치기 전에 실패하고 고친 뒤에 통과해 이 수정 덕분에 고쳤다고 할 수 있습니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig06-doubt-passing.png" alt="시험을 루트로 한 트리입니다. AI가 만든 시험은 고치기 전 코드와 고친 뒤 코드 모두에서 통과해 고쳤는지 알 수 없고, 필요한 시험은 고치기 전에 실패하고 고친 뒤에 통과해 이 수정 덕분에 고쳤다고 할 수 있습니다" width="800" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 6. 왼쪽 칸이 빨간색이어야 오른쪽 초록색에 뜻이 생깁니다.</figcaption>
 </figure>
 
@@ -190,8 +190,8 @@ ZFS에 파일 변경 기록 기능을 제안했습니다. 다른 운영체제까
 
 그날 내가 들고 간 것과 내려놓은 것을 그림으로 놓으면 차이가 분명해집니다. 내려놓은 것은 내 주장이고, 받아들여진 것은 검토자가 다시 볼 수 있는 관측이었습니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig07-claim-vs-observation.png" alt="나, AI, 커널 업스트림 세 참가자의 순서도입니다. 나는 근본이 NFS 소스라는 주장을 내세웠고 AI는 우리 서버만 피해 가는 재발 방지책 셋을 내놓았습니다. 나는 주장을 내려놓고 알림이 준비보다 0.032초 먼저 나갔다는 관측만 업스트림에 보냈고, 틀린 자리라는 답을 받고 한 시간 만에 맞는 자리를 고쳐 다시 보냈습니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig07-claim-vs-observation.png" alt="나, AI, 커널 업스트림 세 참가자의 순서도입니다. 나는 근본이 NFS 소스라는 주장을 내세웠고 AI는 우리 서버만 피해 가는 재발 방지책 셋을 내놓았습니다. 나는 주장을 내려놓고 알림이 준비보다 0.032초 먼저 나갔다는 관측만 업스트림에 보냈고, 틀린 자리라는 답을 받고 한 시간 만에 맞는 자리를 고쳐 다시 보냈습니다" width="533" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 7. 주장을 내려놓고 관측만 들고 가서 세 번째 겹까지 내려갔습니다.</figcaption>
 </figure>
 
@@ -225,15 +225,15 @@ ZFS에 파일 변경 기록 기능을 제안했습니다. 다른 운영체제까
 
 옆 서버에 데이터가 아니라 기록만 쌓인다는 것이 무슨 뜻인지는 구조를 그려 보면 이해하기 쉽습니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig08-zil-replication.png" alt="서버 A에는 데이터 디스크와 급한 쓰기가 먼저 남는 짧은 기록이 있고, 짧은 기록만 기록만 복제라는 화살표로 서버 B의 쌓인 기록으로 갑니다. 서버 B에는 데이터는 가지 않는다고 적혀 있습니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig08-zil-replication.png" alt="서버 A에는 데이터 디스크와 급한 쓰기가 먼저 남는 짧은 기록이 있고, 짧은 기록만 기록만 복제라는 화살표로 서버 B의 쌓인 기록으로 갑니다. 서버 B에는 데이터는 가지 않는다고 적혀 있습니다" width="800" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 8. 급한 쓰기는 짧은 기록에 먼저 남고 그 기록만 옆 서버로 간다</figcaption>
 </figure>
 
 세 단계를 나란히 놓으면 무엇이 달라졌는지가 한눈에 보입니다. 받은 것은 자료에서 명령으로, 다시 화면으로 바뀌었고, 그 때마다 내 손으로 움직인 것이 하나씩 늘었습니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig09-try-it-yourself.png" alt="읽는 자료, 진단 도구의 명령을 직접 쳐 봄, 터미널이 함께 있는 화면의 세 단계가 세로로 이어집니다. 단계마다 사례 하나만 자세히 다룬 자료가 왔다, 값이 계속 바뀐다는 것을 봤다, 옆 서버에는 기록만 쌓인다는 것을 눈으로 봤다가 적혀 있습니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig09-try-it-yourself.png" alt="읽는 자료, 진단 도구의 명령을 직접 쳐 봄, 터미널이 함께 있는 화면의 세 단계가 세로로 이어집니다. 단계마다 사례 하나만 자세히 다룬 자료가 왔다, 값이 계속 바뀐다는 것을 봤다, 옆 서버에는 기록만 쌓인다는 것을 눈으로 봤다가 적혀 있습니다" width="441" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 9. 읽는 자료에서 직접 쳐 보는 화면으로 옮겨 갔습니다.</figcaption>
 </figure>
 
@@ -253,8 +253,8 @@ ZFS에 파일이 만들어지고 바뀌고 지워진 기록을 차례로 읽는 
 
 세 질문을 위에 놓고 올해의 일을 아래에 놓으면 화살표가 전부 늦게 올라가는 것이 보입니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig10-ask-before-start.png" alt="ZFS 변경 기록 기능 제안, 작업 오케스트레이터, 복제 방식 비교 시연이 늦게 물었다는 화살표로 누가 쓰는지, 누가 맡을지, 이미 있는지의 세 질문으로 연결됩니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig10-ask-before-start.png" alt="ZFS 변경 기록 기능 제안, 작업 오케스트레이터, 복제 방식 비교 시연이 늦게 물었다는 화살표로 누가 쓰는지, 누가 맡을지, 이미 있는지의 세 질문으로 연결됩니다" width="668" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 10. 세 질문은 2026년에는 일이 끝난 뒤에야 나왔습니다.</figcaption>
 </figure>
 
@@ -274,8 +274,8 @@ ZFS에 파일이 만들어지고 바뀌고 지워진 기록을 차례로 읽는 
 
 접은 것들을 비교 대상과 함께 놓으면 어떤 것이 하루 만에 접혔고 어떤 것이 몇 달이 걸렸는지가 보입니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig11-fold-with-numbers.png" alt="지금 비교할 수 있었던 경험 저장소, 복구 방법별 모의실험, 꼬리표 색인은 하루 만에 접음으로 가고, 숫자가 쌓일 때까지 걸린 운동 기록 앱과 자동매매는 두 달과 석 달 뒤에 접음으로 갑니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig11-fold-with-numbers.png" alt="지금 비교할 수 있었던 경험 저장소, 복구 방법별 모의실험, 꼬리표 색인은 하루 만에 접음으로 가고, 숫자가 쌓일 때까지 걸린 운동 기록 앱과 자동매매는 두 달과 석 달 뒤에 접음으로 갑니다" width="800" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 11. 지금 비교할 수 있는 것이 있으면 하루 만에 접었습니다.</figcaption>
 </figure>
 
@@ -295,8 +295,8 @@ ZFS에 파일이 만들어지고 바뀌고 지워진 기록을 차례로 읽는 
 
 같은 날의 새벽과 아침을 나란히 놓으면 내 의심이 어디에 쏠려 있었는지가 보입니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig12-still-the-same.png" alt="나와 AI의 순서도입니다. 새벽에는 내가 화살표 방향 하나를 따져 확인했고 AI가 고쳐도 되는 이유를 한 줄로 답했습니다. 아침에는 AI가 마무리 문단을 다듬었다고 알렸고 나는 읽지 않고 허가했는데 사실이 아닌 문장이 들어가 있었습니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig12-still-the-same.png" alt="나와 AI의 순서도입니다. 새벽에는 내가 화살표 방향 하나를 따져 확인했고 AI가 고쳐도 되는 이유를 한 줄로 답했습니다. 아침에는 AI가 마무리 문단을 다듬었다고 알렸고 나는 읽지 않고 허가했는데 사실이 아닌 문장이 들어가 있었습니다" width="689" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 12. 어려운 부분은 의심하면서 쉬운 부분은 그냥 믿었습니다.</figcaption>
 </figure>
 
@@ -332,8 +332,8 @@ AI 시대와 나 절에서 적은 빈자리도 내년 몫입니다. Lustre를 �
 
 올해와 내년의 순서를 나란히 놓으면 그려지는 나가 조금 더 분명해집니다.
 
-<figure>
-<img src="/assets/images/about/who-was-i-2026/fig13-next-year.png" alt="두 흐름이 있습니다. 2026년에는 만들기와 측정 뒤에 질문이 늦게 왔고, 2027년에는 고치기 전에도 되는지, 어디서 쟀는지, 누가 쓰고 누가 맡을지의 세 물음이 만들기와 측정 앞에 옵니다" />
+<figure style="margin:32px 0;text-align:center">
+<img src="/assets/images/about/who-was-i-2026/fig13-next-year.png" alt="두 흐름이 있습니다. 2026년에는 만들기와 측정 뒤에 질문이 늦게 왔고, 2027년에는 고치기 전에도 되는지, 어디서 쟀는지, 누가 쓰고 누가 맡을지의 세 물음이 만들기와 측정 앞에 옵니다" width="800" style="display:block;margin:0 auto" />
 <figcaption style="font-size:13px;color:#8b949e;text-align:center;margin-top:8px">그림 13. 내년에는 세 물음을 일의 앞쪽에서 던집니다.</figcaption>
 </figure>
 
