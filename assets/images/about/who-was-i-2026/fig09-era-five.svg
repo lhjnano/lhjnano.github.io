@@ -5,7 +5,7 @@
 
   <!-- column headers: 12px, left-aligned with the card text (card x + 20) -->
   <text x="43" y="68" font-size="12" fill="#78909c">필요한 역량</text>
-  <text x="290" y="68" font-size="12" fill="#78909c">제게 있는 것</text>
+  <text x="290" y="68" font-size="12" fill="#78909c">있는 것</text>
   <text x="538" y="68" font-size="12" fill="#78909c">비어 있는 것</text>
 
   <!-- row 1 -->
