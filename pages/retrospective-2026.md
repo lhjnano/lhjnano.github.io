@@ -150,14 +150,5 @@ permalink: /about/retrospective/2026/
 
 장면과 인용은 올해 남긴 대화와 작업 기록에서 가져왔고, 달라진 것에 대한 읽기는 해석입니다. 인용은 당시 직접 입력한 말이며 오타만 고쳤습니다.
 
-외부 기준으로 삼은 글은 다음과 같습니다. SKT 개발자 인터뷰는 [블로터의 "코더에서 검증자로" 기사][SKT]에서, 맥킨지의 개발자 역량 변화와 주니어 성장에 대한 견해는 각각 [AI 시대 소프트웨어 개발 담론][맥킨지]과 [AI 시대 인재 육성 기사][맥킨지 인재]에서, 앤드류 응의 네 가지 역량은 [AI 엔지니어링 스킬 맵 번역][앤드류 응]에서, 제조사 사례는 [스웨덴 제조사 연구][스웨덴 연구]에서, 채용 기준과 재교육 비율은 [디지털데일리의 IT 기업 12곳 취재][디지털데일리]에서, 교육 방향은 같은 신문의 [개발자 교육 기사][디지털데일리 교육]에서, 정부 간담회는 [뉴시스 기사][뉴시스]에서 읽었습니다.
-
-[change-detect]: /2026/11/22/ZFS-Changelog-Change-Detection/
-[SKT]: https://www.bloter.net/news/articleView.html?idxno=67399
 [맥킨지]: https://www.mckinsey.com/featured-insights/mckinsey-explainers/ai-powered-software-development-how-technology-is-rewriting-the-rules
-[맥킨지 인재]: https://www.mckinsey.com/capabilities/people-and-organization/our-insights/building-expertise-in-the-age-of-ai-who-trains-the-next-generation
 [앤드류 응]: https://yeongjun-site.vercel.app/writing/andrew-ng-ai-engineering-skills-map-overview
-[스웨덴 연구]: https://www.sciencedirect.com/science/article/pii/S0164121226004656
-[디지털데일리]: https://www.ddaily.co.kr/page/view/2026070118212459594
-[디지털데일리 교육]: https://www.ddaily.co.kr/page/view/2026122411124342447
-[뉴시스]: https://mobile.newsis.com/view/NISX20260313_0003547773
