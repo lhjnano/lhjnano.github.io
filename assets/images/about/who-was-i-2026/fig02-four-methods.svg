@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 277" width="760" role="img" aria-label="진짜인지 가려내는 방법 네 가지">
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="760" height="277" fill="#ffffff"/>
+<text x="380" y="36.5" font-size="18" font-weight="600" fill="#161b22" text-anchor="middle">진짜인지 가려내는 방법 네 가지</text>
+
+<!-- Accent cards 344 x 80, gaps 26. Row 1 y=68, row 2 y=174. Each card: 14px title + two 13px lines -->
+<rect x="23" y="68" width="344" height="80" rx="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.2"/>
+<text x="43" y="92.5" font-size="14" font-weight="600" fill="#1565c0">고치기 전에 실패하는 시험</text>
+<text x="43" y="113.5" font-size="13" fill="#546e7a">고치기 전 코드에서 실패하고</text>
+<text x="43" y="133" font-size="13" fill="#546e7a">고친 뒤에 통과해야 증명입니다</text>
+
+<rect x="393" y="68" width="344" height="80" rx="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.2"/>
+<text x="413" y="92.5" font-size="14" font-weight="600" fill="#1565c0">숫자의 출처</text>
+<text x="413" y="113.5" font-size="13" fill="#546e7a">어디서 잰 숫자인지</text>
+<text x="413" y="133" font-size="13" fill="#546e7a">먼저 묻습니다</text>
+
+<rect x="23" y="174" width="344" height="80" rx="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.2"/>
+<text x="43" y="198.5" font-size="14" font-weight="600" fill="#1565c0">같은 장비에서 전후 비교</text>
+<text x="43" y="219.5" font-size="13" fill="#546e7a">고치기 전과 후를</text>
+<text x="43" y="239" font-size="13" fill="#546e7a">같은 장비에서 봅니다</text>
+
+<rect x="393" y="174" width="344" height="80" rx="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.2"/>
+<text x="413" y="198.5" font-size="14" font-weight="600" fill="#1565c0">AI 없이 설명</text>
+<text x="413" y="219.5" font-size="13" fill="#546e7a">내 입으로 설명하지 못하면</text>
+<text x="413" y="239" font-size="13" fill="#546e7a">아직 내 것이 아닙니다</text>
+</svg>

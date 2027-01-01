@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" role="img" aria-label="통과한 시험은 증명이 아닙니다">
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="760" height="220" fill="#ffffff"/>
+<text x="380" y="36.5" font-size="18" font-weight="600" fill="#161b22" text-anchor="middle">통과한 시험은 증명이 아닙니다</text>
+
+<!-- Column headers over the two cell columns (centres 290 and 466) -->
+<text x="290" y="66" font-size="12" fill="#78909c" text-anchor="middle">고치기 전 코드</text>
+<text x="466" y="66" font-size="12" fill="#78909c" text-anchor="middle">고친 뒤 코드</text>
+
+<!-- Row 1 (AI가 만든 시험): cards 42 tall at y=86, gaps 26. Columns x=23 w=166, x=215 w=150, x=391 w=150, x=567 w=170 -->
+<rect x="23" y="86" width="166" height="42" rx="14" fill="#e6edf3"/>
+<text x="43" y="111.9" font-size="14" fill="#161b22">AI가 만든 시험</text>
+<rect x="215" y="86" width="150" height="42" rx="14" fill="#e6edf3"/>
+<circle cx="263" cy="107.3" r="5" fill="#3fb950"/>
+<text x="290" y="111.9" font-size="14" fill="#161b22" text-anchor="middle">통과</text>
+<rect x="391" y="86" width="150" height="42" rx="14" fill="#e6edf3"/>
+<circle cx="439" cy="107.3" r="5" fill="#3fb950"/>
+<text x="466" y="111.9" font-size="14" fill="#161b22" text-anchor="middle">통과</text>
+<rect x="567" y="86" width="170" height="42" rx="14" fill="#e6edf3"/>
+<text x="586" y="111.2" font-size="12" fill="#78909c">고쳤는지 알 수 없습니다</text>
+
+<!-- Row 2 (필요한 시험): cards at y=154 -->
+<rect x="23" y="154" width="166" height="42" rx="14" fill="#e6edf3"/>
+<text x="43" y="179.9" font-size="14" fill="#161b22">필요한 시험</text>
+<rect x="215" y="154" width="150" height="42" rx="14" fill="#e6edf3"/>
+<circle cx="263" cy="175.3" r="5" fill="#f85149"/>
+<text x="290" y="179.9" font-size="14" fill="#161b22" text-anchor="middle">실패</text>
+<rect x="391" y="154" width="150" height="42" rx="14" fill="#e6edf3"/>
+<circle cx="439" cy="175.3" r="5" fill="#3fb950"/>
+<text x="466" y="179.9" font-size="14" fill="#161b22" text-anchor="middle">통과</text>
+<rect x="567" y="154" width="170" height="42" rx="14" fill="#e6edf3"/>
+<text x="586" y="179.2" font-size="12" fill="#1565c0">이 수정 덕분에 고쳤습니다</text>
+</svg>

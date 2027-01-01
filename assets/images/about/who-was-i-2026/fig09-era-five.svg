@@ -1,0 +1,50 @@
+<svg viewBox="0 0 760 432" width="760" xmlns="http://www.w3.org/2000/svg">
+  <style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+  <rect x="0" y="0" width="760" height="432" fill="#ffffff"/>
+  <text x="380" y="37" font-size="18" font-weight="600" fill="#161b22" text-anchor="middle">AI 시대에 필요한 다섯 가지와 저</text>
+
+  <!-- column headers: 12px, left-aligned with the card text (card x + 20) -->
+  <text x="43" y="68" font-size="12" fill="#78909c">필요한 역량</text>
+  <text x="290" y="68" font-size="12" fill="#78909c">제게 있는 것</text>
+  <text x="538" y="68" font-size="12" fill="#78909c">비어 있는 것</text>
+
+  <!-- row 1 -->
+  <rect x="23" y="87" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <rect x="270" y="87" width="220" height="42" rx="14" fill="#e6edf3"/>
+  <rect x="518" y="87" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <text x="43" y="113" font-size="14" fill="#1565c0">검증과 평가</text>
+  <text x="290" y="113" font-size="13" fill="#546e7a">가려내는 방법 네 가지</text>
+  <text x="538" y="113" font-size="13" fill="#78909c">매번 쓰지는 못합니다</text>
+
+  <!-- row 2 -->
+  <rect x="23" y="157" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <rect x="270" y="157" width="220" height="42" rx="14" fill="#e6edf3"/>
+  <rect x="518" y="157" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <text x="43" y="183" font-size="14" fill="#1565c0">시스템 사고</text>
+  <text x="290" y="183" font-size="13" fill="#546e7a">레이어를 오가는 지도</text>
+  <text x="538" y="183" font-size="13" fill="#78909c">Lustre 깊이</text>
+
+  <!-- row 3 -->
+  <rect x="23" y="227" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <rect x="270" y="227" width="220" height="42" rx="14" fill="#e6edf3"/>
+  <rect x="518" y="227" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <text x="43" y="253" font-size="14" fill="#1565c0">문제와 의도 정의</text>
+  <text x="290" y="253" font-size="13" fill="#546e7a">접는 쪽의 결정</text>
+  <text x="538" y="253" font-size="13" fill="#78909c">시작하기 전에 묻기</text>
+
+  <!-- row 4 -->
+  <rect x="23" y="297" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <rect x="270" y="297" width="220" height="42" rx="14" fill="#e6edf3"/>
+  <rect x="518" y="297" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <text x="43" y="323" font-size="14" fill="#1565c0">도메인 지식</text>
+  <text x="290" y="323" font-size="13" fill="#546e7a">ZFS, S3 게이트웨이, NFS</text>
+  <text x="538" y="323" font-size="13" fill="#78909c">손으로 해 본 것</text>
+
+  <!-- row 5 -->
+  <rect x="23" y="367" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <rect x="270" y="367" width="220" height="42" rx="14" fill="#e6edf3"/>
+  <rect x="518" y="367" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
+  <text x="43" y="393" font-size="14" fill="#1565c0">AI 조율</text>
+  <text x="290" y="393" font-size="13" fill="#546e7a">그림과 관측으로 지시</text>
+  <text x="538" y="393" font-size="13" fill="#78909c">팀에 옮기기</text>
+</svg>

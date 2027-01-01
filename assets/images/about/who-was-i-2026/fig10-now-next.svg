@@ -1,0 +1,33 @@
+<svg viewBox="0 0 760 333" width="760" xmlns="http://www.w3.org/2000/svg">
+  <style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="333" fill="#ffffff"/>
+  <text x="380" y="37" font-size="18" font-weight="600" fill="#161b22" text-anchor="middle">지금까지와 내년</text>
+
+  <!-- left container: x=23, y=60, w=343, h=250, right edge=366 -->
+  <rect x="23" y="60" width="343" height="250" rx="20" fill="#e6edf3"/>
+  <text x="43" y="88" font-size="11" fill="#78909c">지금까지</text>
+  <rect x="43" y="108" width="303" height="42" rx="14" fill="#ffffff"/>
+  <text x="63" y="134" font-size="14" fill="#161b22">만드는 속도는 문제가 아닙니다</text>
+  <rect x="43" y="178" width="303" height="42" rx="14" fill="#ffffff"/>
+  <text x="63" y="204" font-size="14" fill="#161b22">가려내는 방법 네 가지</text>
+  <rect x="43" y="248" width="303" height="42" rx="14" fill="#ffffff"/>
+  <text x="63" y="274" font-size="14" fill="#161b22">아직 습관은 아닙니다</text>
+
+  <!-- right container: x=394, y=60, w=343, h=250, right edge=737 -->
+  <rect x="394" y="60" width="343" height="250" rx="20" fill="#e6edf3"/>
+  <text x="414" y="88" font-size="11" fill="#78909c">내년</text>
+  <rect x="414" y="108" width="303" height="42" rx="14" fill="#ffffff"/>
+  <text x="434" y="134" font-size="14" fill="#161b22">세 물음을 일의 앞쪽에서</text>
+  <rect x="414" y="178" width="303" height="42" rx="14" fill="#ffffff"/>
+  <text x="434" y="204" font-size="14" fill="#161b22">한두 레이어는 AI 없이 설명</text>
+  <rect x="414" y="248" width="303" height="42" rx="14" fill="#ffffff"/>
+  <text x="434" y="274" font-size="14" fill="#161b22">방법을 팀에 옮깁니다</text>
+
+  <!-- arrow at the containers' vertical centre (y=185): start 366+5, line ends 394-11 -->
+  <path d="M371,185 L 383,185" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+</svg>

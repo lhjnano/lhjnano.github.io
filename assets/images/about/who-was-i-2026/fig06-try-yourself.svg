@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" width="760" role="img" aria-label="읽는 자료에서 직접 쳐 보는 화면으로">
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="760" height="190" fill="#ffffff"/>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#8b949e"/>
+  </marker>
+</defs>
+<text x="380" y="36.5" font-size="18" fill="#161b22" font-weight="600" text-anchor="middle">읽는 자료에서 직접 쳐 보는 화면으로</text>
+
+<!-- Cards y=58..138, arrows at y=98; card 1 x=24..244, card 2 x=270..490, card 3 x=516..736 -->
+<rect x="24" y="58" width="220" height="80" rx="14" fill="#e6edf3"/>
+<text x="44" y="82" font-size="14" fill="#161b22">읽는 자료</text>
+<text x="44" y="104" font-size="13" fill="#546e7a">사례 하나만 자세히 다룬</text>
+<text x="44" y="123.5" font-size="13" fill="#546e7a">자료가 왔습니다</text>
+
+<path d="M249,98 L 259,98" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="270" y="58" width="220" height="80" rx="14" fill="#e6edf3"/>
+<text x="290" y="82" font-size="14" fill="#161b22">직접 쳐 본 명령</text>
+<text x="290" y="104" font-size="13" fill="#546e7a">값이 계속 바뀐다는 것을</text>
+<text x="290" y="123.5" font-size="13" fill="#546e7a">보았습니다</text>
+
+<path d="M495,98 L 505,98" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="516" y="58" width="220" height="80" rx="14" fill="#e6edf3"/>
+<text x="536" y="82" font-size="14" fill="#161b22">터미널이 있는 화면</text>
+<text x="536" y="104" font-size="13" fill="#546e7a">옆 서버에는 기록만</text>
+<text x="536" y="123.5" font-size="13" fill="#546e7a">쌓인다는 것을 보았습니다</text>
+
+<text x="380" y="164" font-size="12" fill="#78909c" text-anchor="middle">두 달 만든 기능의 뜻이 손에 잡힌 날은 직접 쳐 본 날이었습니다</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 318" width="760" role="img" aria-label="급한 쓰기는 짧은 기록에 먼저 남고 그 기록만 옆 서버로 갑니다">
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="760" height="318" fill="#ffffff"/>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#8b949e"/>
+  </marker>
+</defs>
+<text x="380" y="36.5" font-size="18" fill="#161b22" font-weight="600" text-anchor="middle">급한 쓰기는 짧은 기록에 먼저 남고 그 기록만 옆 서버로 갑니다</text>
+
+<!-- Server A container x=24..315, y=60..267 (padding 20) -->
+<rect x="24" y="60" width="291" height="207" rx="18" fill="none" stroke="#8b949e" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="44" y="88" font-size="11" fill="#78909c">서버 A</text>
+<rect x="44" y="108" width="251" height="42" rx="14" fill="#e6edf3"/>
+<text x="64" y="133.9" font-size="14" fill="#161b22">데이터 디스크</text>
+<rect x="44" y="177" width="251" height="42" rx="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.2"/>
+<text x="64" y="202.9" font-size="14" fill="#161b22" font-weight="600">짧은 기록</text>
+<text x="44" y="244" font-size="12" fill="#78909c">급한 쓰기가 먼저 남는 곳</text>
+
+<!-- Replication arrow at y=198 from server A wall (315) to server B wall (445) -->
+<path d="M320,198 L 434,198" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="380" y="182" font-size="12" fill="#546e7a" text-anchor="middle">기록만 복제</text>
+
+<!-- Server B container x=445..736, y=60..267 (padding 20) -->
+<rect x="445" y="60" width="291" height="207" rx="18" fill="none" stroke="#8b949e" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="465" y="88" font-size="11" fill="#78909c">서버 B</text>
+<rect x="465" y="177" width="251" height="42" rx="14" fill="#e6edf3"/>
+<text x="485" y="202.9" font-size="14" fill="#161b22">쌓인 기록</text>
+<text x="465" y="244" font-size="12" fill="#78909c">데이터는 가지 않습니다</text>
+
+<text x="380" y="292" font-size="12" fill="#78909c" text-anchor="middle">서버 A가 꺼져도 서버 B의 기록으로 다시 재생할 수 있습니다</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 278" width="760" role="img" aria-label="올해 배운 여섯 가지">
+<style>text{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}</style>
+<rect x="0" y="0" width="760" height="278" fill="#ffffff"/>
+<text x="380" y="36.5" font-size="18" font-weight="600" fill="#161b22" text-anchor="middle">올해 배운 여섯 가지</text>
+
+<!-- Cards 220 x 80, gaps 27. Row 1 y=68, row 2 y=175. Each card: 14px title + two 13px lines -->
+<rect x="23" y="68" width="220" height="80" rx="14" fill="#e6edf3"/>
+<text x="43" y="92.5" font-size="14" fill="#161b22">이유를 물었습니다</text>
+<text x="43" y="113.5" font-size="13" fill="#546e7a">모른다고 쓰고</text>
+<text x="43" y="133" font-size="13" fill="#546e7a">그림을 요구했습니다</text>
+
+<rect x="270" y="68" width="220" height="80" rx="14" fill="#e6edf3"/>
+<text x="290" y="92.5" font-size="14" fill="#161b22">통과를 의심했습니다</text>
+<text x="290" y="113.5" font-size="13" fill="#546e7a">고치기 전에 실패하는</text>
+<text x="290" y="133" font-size="13" fill="#546e7a">시험을 찾았습니다</text>
+
+<rect x="517" y="68" width="220" height="80" rx="14" fill="#e6edf3"/>
+<text x="537" y="92.5" font-size="14" fill="#161b22">주장과 관측을 가르렸습니다</text>
+<text x="537" y="113.5" font-size="13" fill="#546e7a">관측만 들고</text>
+<text x="537" y="133" font-size="13" fill="#546e7a">커널까지 내려갔습니다</text>
+
+<rect x="23" y="175" width="220" height="80" rx="14" fill="#e6edf3"/>
+<text x="43" y="199.5" font-size="14" fill="#161b22">직접 쳐 보았습니다</text>
+<text x="43" y="220.5" font-size="13" fill="#546e7a">읽는 자료 대신</text>
+<text x="43" y="240" font-size="13" fill="#546e7a">손으로 확인했습니다</text>
+
+<rect x="270" y="175" width="220" height="80" rx="14" fill="#e6edf3"/>
+<text x="290" y="199.5" font-size="14" fill="#161b22">시작 전에 물었습니다</text>
+<text x="290" y="220.5" font-size="13" fill="#546e7a">누가 쓰고</text>
+<text x="290" y="240" font-size="13" fill="#546e7a">누가 맡을지를 먼저</text>
+
+<rect x="517" y="175" width="220" height="80" rx="14" fill="#e6edf3"/>
+<text x="537" y="199.5" font-size="14" fill="#161b22">접을 때를 알았습니다</text>
+<text x="537" y="220.5" font-size="13" fill="#546e7a">비교할 수 있으면</text>
+<text x="537" y="240" font-size="13" fill="#546e7a">하루 만에 접었습니다</text>
+</svg>
