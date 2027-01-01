@@ -30,7 +30,7 @@
 <text x="290" y="240" font-size="13" fill="#546e7a">누가 쓰고 맡을지 물었습니다</text>
 
 <rect x="517" y="175" width="220" height="80" rx="14" fill="#e6edf3"/>
-<text x="537" y="199.5" font-size="14" fill="#161b22">숫자가 있으면 접었습니다</text>
-<text x="537" y="220.5" font-size="13" fill="#546e7a">비교할 것이 있으면</text>
-<text x="537" y="240" font-size="13" fill="#546e7a">하루 만에 끝냈습니다</text>
+<text x="537" y="199.5" font-size="14" fill="#161b22">숫자로 프로젝트를 접었습니다</text>
+<text x="537" y="220.5" font-size="13" fill="#546e7a">비교할 숫자가 있으면</text>
+<text x="537" y="240" font-size="13" fill="#546e7a">하루 만에 접었습니다</text>
 </svg>
