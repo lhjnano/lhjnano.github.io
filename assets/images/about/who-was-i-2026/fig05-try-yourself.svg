@@ -25,8 +25,8 @@
 
 <rect x="516" y="58" width="220" height="80" rx="14" fill="#e6edf3"/>
 <text x="536" y="82" font-size="14" fill="#161b22">터미널이 있는 화면</text>
-<text x="536" y="104" font-size="13" fill="#546e7a">옆 서버에는 기록만</text>
-<text x="536" y="123.5" font-size="13" fill="#546e7a">쌓인다는 것을 보았습니다</text>
+<text x="536" y="104" font-size="13" fill="#546e7a">두 달 만든 기능의</text>
+<text x="536" y="123.5" font-size="13" fill="#546e7a">뜻이 잡혔습니다</text>
 
 <text x="380" y="164" font-size="12" fill="#78909c" text-anchor="middle">두 달 만든 기능의 뜻이 손에 잡힌 날은 직접 쳐 본 날이었습니다</text>
 </svg>

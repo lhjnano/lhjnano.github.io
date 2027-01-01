@@ -15,9 +15,9 @@
 <text x="290" y="133" font-size="13" fill="#546e7a">시험을 찾았습니다</text>
 
 <rect x="517" y="68" width="220" height="80" rx="14" fill="#e6edf3"/>
-<text x="537" y="92.5" font-size="14" fill="#161b22">주장과 관측을 나누었습니다</text>
-<text x="537" y="113.5" font-size="13" fill="#546e7a">관측만 들고</text>
-<text x="537" y="133" font-size="13" fill="#546e7a">커널까지 내려갔습니다</text>
+<text x="537" y="92.5" font-size="14" fill="#161b22">원인을 아래에서 찾았습니다</text>
+<text x="537" y="113.5" font-size="13" fill="#546e7a">증상은 위에서 보고되고</text>
+<text x="537" y="133" font-size="13" fill="#546e7a">원인은 아래에서 찾았습니다</text>
 
 <rect x="23" y="175" width="220" height="80" rx="14" fill="#e6edf3"/>
 <text x="43" y="199.5" font-size="14" fill="#161b22">직접 쳐 보았습니다</text>

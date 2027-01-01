@@ -37,7 +37,7 @@
   <rect x="270" y="297" width="220" height="42" rx="14" fill="#e6edf3"/>
   <rect x="518" y="297" width="219" height="42" rx="14" fill="#ffffff" stroke="#e6edf3" stroke-width="1"/>
   <text x="43" y="323" font-size="14" fill="#1565c0">도메인 지식</text>
-  <text x="290" y="323" font-size="13" fill="#546e7a">ZFS, S3 게이트웨이, NFS</text>
+  <text x="290" y="323" font-size="13" fill="#546e7a">ZFS, S3 게이트웨이</text>
   <text x="538" y="323" font-size="13" fill="#78909c">손으로 해 본 것</text>
 
   <!-- row 5 -->
