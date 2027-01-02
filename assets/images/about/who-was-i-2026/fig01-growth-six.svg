@@ -25,9 +25,9 @@
 <text x="43" y="240" font-size="13" fill="#546e7a">손으로 확인했습니다</text>
 
 <rect x="270" y="175" width="220" height="80" rx="14" fill="#e6edf3"/>
-<text x="290" y="199.5" font-size="14" fill="#161b22">시작 전에 확인했습니다</text>
-<text x="290" y="220.5" font-size="13" fill="#546e7a">겹치는 일을 피하려고</text>
-<text x="290" y="240" font-size="13" fill="#546e7a">누가 쓰고 맡을지 물었습니다</text>
+<text x="290" y="199.5" font-size="14" fill="#161b22">시작 전에 묻지 못했습니다</text>
+<text x="290" y="220.5" font-size="13" fill="#546e7a">누가 쓰고 맡을지를</text>
+<text x="290" y="240" font-size="13" fill="#546e7a">일이 끝난 뒤에 배웠습니다</text>
 
 <rect x="517" y="175" width="220" height="80" rx="14" fill="#e6edf3"/>
 <text x="537" y="199.5" font-size="14" fill="#161b22">숫자로 프로젝트를 접었습니다</text>
